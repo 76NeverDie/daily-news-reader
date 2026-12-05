@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-04T19:47:36.659Z",
+  "generatedAt": "2026-12-05T03:49:58.569Z",
   "date": "2026-12-05",
   "sources": [
     {
       "id": "xuexi",
       "name": "学习强国",
       "note": "学习强国未提供公开数据接口，本栏展示人民网时政、理论、党建、评论等官方同源内容",
-      "status": "stale",
-      "count": 11,
+      "status": "ok",
+      "count": 8,
       "error": null
     },
     {
       "id": "people",
       "name": "人民日报",
       "note": "人民日报当日电子版版面 + 人民网当日要闻",
-      "status": "stale",
+      "status": "ok",
       "count": 40,
-      "error": "电子版 HTTP 404"
+      "error": null
     },
     {
       "id": "bloomberg",
@@ -45,661 +45,1336 @@
   ],
   "items": [
     {
+      "title": "新时代贵州\"桥\"变",
+      "url": "http://politics.people.com.cn/n1/2026/1205/c461001-40846057.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "时政",
+      "source": "xuexi",
+      "id": "183b8c71183e5922"
+    },
+    {
+      "title": "总书记讲述包拯著诗明志故事的深意",
+      "url": "http://politics.people.com.cn/n1/2026/1205/c461001-40846225.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "时政",
+      "source": "xuexi",
+      "id": "358445ce967ed76e"
+    },
+    {
+      "title": "兜住最困难的群众 接住最急迫的需求",
+      "url": "http://politics.people.com.cn/n1/2026/1205/c461001-40846058.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "时政",
+      "source": "xuexi",
+      "id": "00f4d5b2fd4c71cf"
+    },
+    {
+      "title": "人类发展指数跃上新台阶,中国何以做到?",
+      "url": "http://opinion.people.com.cn/n1/2026/1205/c461529-40846066.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "评论",
+      "source": "xuexi",
+      "id": "d4d9b3d37cac64d8"
+    },
+    {
+      "title": "北京数智赋能医保基金管理突出问题整治",
+      "url": "http://politics.people.com.cn/n1/2026/1205/c461001-40846059.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "时政",
+      "source": "xuexi",
+      "id": "18bf77212225bbd0"
+    },
+    {
+      "title": "量质齐发力 壮大新兴支柱产业",
+      "url": "http://theory.people.com.cn/n1/2026/1205/c40531-40846158.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "理论",
+      "source": "xuexi",
+      "id": "ae130d0637e1d151"
+    },
+    {
+      "title": "中央纪委国家监委召开河北暗访调研情况反馈会",
+      "url": "http://politics.people.com.cn/n1/2026/1205/c1001-40846077.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "时政",
+      "source": "xuexi",
+      "id": "d9ddd7c4753701b7"
+    },
+    {
+      "title": "2026中国正能量网络精品征集展播活动启动",
+      "url": "http://politics.people.com.cn/n1/2026/1205/c461001-40846084.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "时政",
+      "source": "xuexi",
+      "id": "cb4b376468629b21"
+    },
+    {
+      "title": "9.9万亿元让创新有保险",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846062.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "a891b788944d9791"
+    },
+    {
+      "title": "学习·故事|怎样写出好报道? 习近平强调\"深入\"",
+      "url": "https://cpc.people.com.cn/n1/2026/1205/c164113-40846193.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "674ef36fc0c01d9b"
+    },
+    {
+      "title": "西藏因地制宜集聚发展势能",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846060.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "0423cdbcd5558962"
+    },
+    {
+      "title": "活力中国调研行|自贸港持续释放开放效益",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846063.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "a051841fb13388d9"
+    },
+    {
+      "title": "中餐:绵延古今的生活史诗",
+      "url": "http://ent.people.com.cn/n1/2026/1205/c1012-40846093.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "103cc7f4b001e527"
+    },
+    {
+      "title": "一餐一味,品懂中国",
+      "url": "http://ent.people.com.cn/n1/2026/1205/c1012-40846094.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "1897d1cb3429bddc"
+    },
+    {
+      "title": "海军参加第十六届中国航展舰艇编队抵达珠海",
+      "url": "http://military.people.com.cn/n1/2026/1205/c1011-40846201.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "军事",
+      "source": "people",
+      "id": "0f6b909e81dea02b"
+    },
+    {
+      "title": "拉加德将出任世界经济论坛主席",
+      "url": "http://world.people.com.cn/n1/2026/1205/c1002-40846056.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "国际",
+      "source": "people",
+      "id": "0625de0441e82314"
+    },
+    {
+      "title": "中国常驻世贸组织代表团举办\"北京时刻\"招待会",
+      "url": "http://world.people.com.cn/n1/2026/1205/c1002-40846042.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "国际",
+      "source": "people",
+      "id": "2901476a8c13eb02"
+    },
+    {
+      "title": "广东珠海：多型战机长空列阵演练",
+      "url": "http://pic.people.com.cn/n1/2026/1205/c1016-40846236.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "图片",
+      "source": "people",
+      "id": "3a85f6aed2420753"
+    },
+    {
+      "title": "江西婺源：冬日山村晒“丰景”",
+      "url": "http://pic.people.com.cn/n1/2026/1205/c1016-40846238.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "图片",
+      "source": "people",
+      "id": "eecf314cdb872948"
+    },
+    {
+      "title": "豫园冬色美 游人赏古园",
+      "url": "http://pic.people.com.cn/n1/2026/1205/c1016-40846237.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "图片",
+      "source": "people",
+      "id": "2c85607e9c9b9325"
+    },
+    {
+      "title": "新疆呼图壁：冬日湿地银装素裹",
+      "url": "http://pic.people.com.cn/n1/2026/1205/c1016-40846241.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "图片",
+      "source": "people",
+      "id": "2518a1e9210fc6c6"
+    },
+    {
+      "title": "四川眉山：萝卜丰收",
+      "url": "http://pic.people.com.cn/n1/2026/1205/c1016-40846234.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "图片",
+      "source": "people",
+      "id": "0fddfb731fa4325b"
+    },
+    {
+      "title": "黑龙江发布干部任前公示",
+      "url": "http://renshi.people.com.cn/n1/2026/1205/c139617-40846138.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "1aedcc514ed40877"
+    },
+    {
+      "title": "柑橘满枝头 果农喜增收",
+      "url": "http://fanfu.people.com.cn/n1/2026/1205/c64371-40846136.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "7fd036eddc02d389"
+    },
+    {
+      "title": "监督护生态 发展“绿意”浓",
+      "url": "http://fanfu.people.com.cn/n1/2026/1205/c64371-40846135.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "83cd73d2336f1e02"
+    },
+    {
+      "title": "丰碑永矗七里岗",
+      "url": "https://cpc.people.com.cn/n1/2026/1205/c443712-40846153.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "54b14d23a1e9eb3c"
+    },
+    {
+      "title": "推进基础教育高质量发展有新部署",
+      "url": "http://edu.people.com.cn/n1/2026/1205/c1006-40846085.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "教育",
+      "source": "people",
+      "id": "6f2074cd44bddbab"
+    },
+    {
+      "title": "中方敦促少数西方国家彻底取消单边强制措施",
+      "url": "http://world.people.com.cn/n1/2026/1205/c1002-40846155.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "国际",
+      "source": "people",
+      "id": "f41b44218d254503"
+    },
+    {
+      "title": "牙膏有了强制性国家标准",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846064.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "85628f2b5c87ad5a"
+    },
+    {
+      "title": "使命在肩 法治在心——“2026年度法治人物”群像扫描",
+      "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846078.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "社会",
+      "source": "people",
+      "id": "ca6d6c59ff81fc9a"
+    },
+    {
+      "title": "高端访谈｜“读懂中国对世界各国具有重要意义”",
+      "url": "http://world.people.com.cn/n1/2026/1205/c1002-40846067.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "国际",
+      "source": "people",
+      "id": "73b1c5881824221c"
+    },
+    {
+      "title": "评论｜涉企乱收费咋治？有“办法”",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846086.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "ca001a043b705790"
+    },
+    {
+      "title": "世界最快高铁列车完成设计定型",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846222.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "1c226cdd7ceae457"
+    },
+    {
+      "title": "低碳暖流进万家 能源保供“绿”意浓",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846231.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "326c5e821324a373"
+    },
+    {
+      "title": "广东江门：社区有事，找“婆婆妈妈公司”",
+      "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846079.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "社会",
+      "source": "people",
+      "id": "e1fabbefbe1583cd"
+    },
+    {
+      "title": "从难题中看到良机",
+      "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846080.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "社会",
+      "source": "people",
+      "id": "cf8e8bc0b3097324"
+    },
+    {
+      "title": "毛纳村，与雨林共生",
+      "url": "http://env.people.com.cn/n1/2026/1205/c1010-40846081.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "c0c75e879164da10"
+    },
+    {
+      "title": "石头做衣服，看懂玄武岩“变身记”",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846087.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "7f84fc5c7d1b3f2c"
+    },
+    {
+      "title": "福建：“小发票”里的“大民生”",
+      "url": "http://fj.people.com.cn/n2/2026/1205/c181466-41770607.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "3cb918ccb8d706b1"
+    },
+    {
+      "title": "河北：一张健身网，如何越过省界",
+      "url": "http://he.people.com.cn/n2/2026/1205/c192235-41770534.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "ffb7917162385ed2"
+    },
+    {
+      "title": "贵州：科学减重 为健康“加分”",
+      "url": "http://gz.people.com.cn/n2/2026/1205/c222152-41770488.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "要闻",
+      "source": "people",
+      "id": "c4f2ad557633bd39"
+    },
+    {
+      "title": "唠“科”｜冰川消融 我们怎样“跑赢”灾害链",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846088.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "1e2ccc9a36cde1fb"
+    },
+    {
+      "title": "宁德福鼎隧道车辆着火事故已致26人死亡",
+      "url": "http://society.people.com.cn/n1/2026/1205/c1008-40846239.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "社会",
+      "source": "people",
+      "id": "d0289f3c6188e3eb"
+    },
+    {
+      "title": "2060年我国终端电气化率将达到62%",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846152.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "68dbf3babeff73d4"
+    },
+    {
+      "title": "1.69万户商家入驻全国放心消费平台",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846139.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "1edb03cc33e45a19"
+    },
+    {
+      "title": "11月份大宗商品价格指数同比上涨15.5%",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846151.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "3c75f8de5fc77634"
+    },
+    {
+      "title": "生物制造业迎来首个五年规划",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846149.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "7dacbe2600064de5"
+    },
+    {
+      "title": "脑机接口领域融资活跃 科研成果频现",
+      "url": "http://finance.people.com.cn/n1/2026/1205/c1004-40846154.html",
+      "summary": "",
+      "date": "2026-12-05",
+      "channel": "财经",
+      "source": "people",
+      "id": "b08916a1ed06f778"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+      "summary": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.",
+      "date": "2026-12-05",
+      "id": "9e6d3cd044f6de91"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+      "summary": "At least 22 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television.",
+      "date": "2026-12-05",
+      "id": "8e5d8059722481c1"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+      "summary": "This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly.",
+      "date": "2026-12-05",
+      "id": "63f28bd4de59700e"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
+      "summary": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on wha",
+      "date": "2026-12-05",
+      "id": "e820ef683df870e6"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
+      "summary": "Nvidia Corp.’s rough week ended on a particularly painful note Friday, with revelations about its financial reporting, board investigations and unflattering congressional testimony signaling that the company’s crisis is ",
+      "date": "2026-12-05",
+      "id": "1d2c06bfc02e9438"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
+      "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new detail on the chipmaker’s approach to dealmaking, telling lawmakers in a congressional interview that he is often personally involved in the process.",
+      "date": "2026-12-05",
+      "id": "3ed5b8ebfbdd0a44"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Houthi Missile Debris Injures 4 in Riyadh, Eisenkot Faces Sunday Deadline",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/houthi-missile-debris-injures-4-in-riyadh-eisenkot-faces-sunday-deadline",
+      "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus",
+      "date": "2026-12-05",
+      "id": "abaa3786443e8c7a"
+    },
+    {
       "source": "baidu",
       "kind": "hot",
       "rank": 1,
-      "title": "中小学幼儿园全面设置公安机关护学岗",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97",
-      "summary": "12月4日，教育部明确中小学幼儿园全面设置公安机关“护学岗”，学生上下学须“三见”：见警察、见警车、见警灯。",
-      "hot": 7809365,
+      "title": "歼-35A当着全场记者的镜头隐身消失",
+      "url": "https://www.baidu.com/s?wd=%E6%AD%BC-35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1",
+      "summary": "12月4日，在第16届中国航展正式开幕前的预热飞行展示环节，歼-35A当着全场到场记者的镜头完成机动动作后迅速隐入云层，记者发出了“到哪去了？像不见了一样”的惊呼，直观感受到了这款战机的全方位隐身性能。",
+      "hot": 7808870,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "406e2710fdeb35fd"
+      "id": "a9450edf761dfdba"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 2,
-      "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
-      "url": "https://www.baidu.com/s?wd=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD",
-      "summary": "蔡天凤案三名被告被裁定谋杀罪成立，暂委法官祁彦辉判处三人终身监禁。蔡天凤丈夫和继父听到判决后失声痛哭。旁听人员称追了几年终于看到坏人得到惩罚。按照香港法律，三人可上诉但大概率被驳回。",
-      "hot": 7713278,
+      "title": "福建隧道火灾已致26人死亡",
+      "url": "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "summary": "12月4日23时59分，福建省宁德市吉坑隧道内发生火情。12月5日，记者从宁德市相关部门获悉，事故造成现场22人死亡，14人送医后4人死亡，10人无生命危险，目前搜救工作已结束。",
+      "hot": 7714659,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "ec37184b7705e814"
+      "id": "b31247ae0046a6cd"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 3,
-      "title": "从“世界工厂”到“方案提供者”",
-      "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D",
-      "summary": "如今越来越多采购商带着产业升级的明确需求而来，将中国智造的纺织装备、转型经验视为合作核心。海外客商需求的转变，折射出中国纺织产业在全球价值链中的位势之变。从一根根纱线到一条条数据链，中国纺织产业的智造实践正为海外传统产业升级提供可借鉴的中国方案。",
-      "hot": 7617168,
+      "title": "全球首艘、刷新纪录！多领域获新突破",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E9%A6%96%E8%89%98%E3%80%81%E5%88%B7%E6%96%B0%E7%BA%AA%E5%BD%95%EF%BC%81%E5%A4%9A%E9%A2%86%E5%9F%9F%E8%8E%B7%E6%96%B0%E7%AA%81%E7%A0%B4",
+      "summary": "近期，我国在商业航天、6G卫星网络、特种船研制等领域收获多项新突破，一批新技术、新成果相继落地。全球首艘6风帆助力滚装船交付；激光通信实验成功，速率刷新纪录；我国成功发射空间试验器组合体；力箭一号打通陆海两条发射通路。",
+      "hot": 7617735,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "4d5892c4565269aa"
+      "id": "455c8ae43245b702"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 4,
-      "title": "老外吃中餐吃成了“老内”",
-      "url": "https://www.baidu.com/s?wd=%E8%80%81%E5%A4%96%E5%90%83%E4%B8%AD%E9%A4%90%E5%90%83%E6%88%90%E4%BA%86%E2%80%9C%E8%80%81%E5%86%85%E2%80%9D",
-      "summary": "中餐申遗成功，像加拿大博主安老师这样深爱中餐、融入中式生活的外籍人士被网友称作 “老内”。中国文化不靠说教，以美食、生活体验润物无声，展现独特吸引力，也成为发展的软实力。",
-      "hot": 7521614,
+      "title": "“零元面馆”老板避谈闭店原因",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9B%B6%E5%85%83%E9%9D%A2%E9%A6%86%E2%80%9D%E8%80%81%E6%9D%BF%E9%81%BF%E8%B0%88%E9%97%AD%E5%BA%97%E5%8E%9F%E5%9B%A0",
+      "summary": "12月4日，记者实地走访发现，南京“零元面馆”殷巷店已闭店，同属一排的周边商铺也全部挂锁停业。物业证实店主们均选择到期不租，街道办称系商家自主决定，未收到关停要求。记者就门店是否恢复营业提出采访，相关方不予接受，门店重开计划以及 “零元” 经营模式后续安排暂无明确答复。",
+      "hot": 7520549,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "da4142ce18e90179"
+      "id": "d9e391ecd69d2015"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 5,
-      "title": "明星火锅店贤合庄成失信被执行人",
-      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E7%81%AB%E9%94%85%E5%BA%97%E8%B4%A4%E5%90%88%E5%BA%84%E6%88%90%E5%A4%B1%E4%BF%A1%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA",
-      "summary": "由陈赫、叶一茜、朱桢2015年创立的明星火锅品牌贤合庄，其关联公司现已成为失信被执行人。品牌巅峰时期门店约800家，如今仅剩下十几家还在营业，几位明星早已退出持股。",
-      "hot": 7426541,
+      "title": "华人厨师纽约地铁被殴打 已宣告身亡",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E8%A2%AB%E6%AE%B4%E6%89%93+%E5%B7%B2%E5%AE%A3%E5%91%8A%E8%BA%AB%E4%BA%A1",
+      "summary": "当地时间4日，纽约布鲁克林遭两名少年殴打踩踏气管的华人厨师梁杰才被宣告身亡。检方拟将17岁主嫌控罪升级为二级谋杀，踩踏致命部位的12岁嫌犯因年龄无法以成人受审。此前，11月25日晚，梁杰才在地铁站遭两名少年挑衅并殴打至昏迷瘫痪。",
+      "hot": 7426919,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "e90325e56a887487"
+      "id": "39ec1a5f48461e82"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 6,
-      "title": "双枪机器人出枪",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA",
-      "summary": "近日，一款“双枪机器人”出枪画面引发关注。该机器人与无人战车、机器狗等组成无人协同作战系统，集“智-联-侦-打”于一体，可完成区域巡逻、要地防护、反恐维稳及支援打击等任务。",
-      "hot": 7331399,
+      "title": "福建隧道事故亲历者：有人熏得全是灰",
+      "url": "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E4%BA%B2%E5%8E%86%E8%80%85%EF%BC%9A%E6%9C%89%E4%BA%BA%E7%86%8F%E5%BE%97%E5%85%A8%E6%98%AF%E7%81%B0",
+      "summary": "12月5日0时许，沈海高速福建宁德吉坑隧道内一货车起火，浓烟倒灌致途经人员被困。货车司机蒋师傅驶入隧道后遭遇浓烟，及时组织多名司乘撤离避险，有人被熏得满身黑灰。事发后多部门到场救援处置，火情已扑灭，善后与事故调查工作正在进行。",
+      "hot": 7328188,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "8c10e5b66f3d9f99"
+      "id": "11dd8453f91c152b"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 7,
-      "title": "未来10年 孩子要往这些方向培养",
-      "url": "https://www.baidu.com/s?wd=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB",
-      "summary": "教育部宣传教育中心等机构联合制作本文，聚焦探讨未来十年，孩子应当把握的培养方向，为家庭教育提供参考。",
-      "hot": 7237780,
+      "title": "混团世界杯：日本vs韩国",
+      "url": "https://www.baidu.com/s?wd=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E6%97%A5%E6%9C%ACvs%E9%9F%A9%E5%9B%BD",
+      "summary": "",
+      "hot": 7238258,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "93e83cfed4b655e3"
+      "id": "70b29a576f55236c"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 8,
-      "title": "一到睡前就忍不住想吃东西怎么办",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E",
-      "summary": "不少人睡前总想吃东西，夜宵成“第四餐”，易打乱代谢节律，提升肝病风险。可依据进食与入睡间隔选择食物，分清饥饿与嘴馋，循序渐进调整晚餐时间，按需少量加餐。",
-      "hot": 7140697,
+      "title": "高圆圆：这么近这么亲 周末到天津",
+      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%9C%86%E5%9C%86%EF%BC%9A%E8%BF%99%E4%B9%88%E8%BF%91%E8%BF%99%E4%B9%88%E4%BA%B2+%E5%91%A8%E6%9C%AB%E5%88%B0%E5%A4%A9%E6%B4%A5",
+      "summary": "12月4日，演员高圆圆更新社交媒体，一行人到天津狐狸峪徒步，耗时4小时。并配文：这么近这么亲，周末到天津。",
+      "hot": 7142842,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "145828f90877fa1f"
+      "id": "a6f77c5fa8b3b127"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 9,
-      "title": "当年的“非主流”都长成了“好汉”",
-      "url": "https://www.baidu.com/s?wd=%E5%BD%93%E5%B9%B4%E7%9A%84%E2%80%9C%E9%9D%9E%E4%B8%BB%E6%B5%81%E2%80%9D%E9%83%BD%E9%95%BF%E6%88%90%E4%BA%86%E2%80%9C%E5%A5%BD%E6%B1%89%E2%80%9D",
-      "summary": "当年的“非主流”听众如今都长成了“好汉”！近日，歌手徐良在济南奥体中心举办演唱会。徐良在演唱对唱歌曲时，邀请在场观众担任演唱嘉宾，全场齐唱《好汉歌》，现场互动氛围热烈。",
-      "hot": 7043677,
+      "title": "新一代科幻战机“金乌”首次亮相",
+      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E4%B8%80%E4%BB%A3%E7%A7%91%E5%B9%BB%E6%88%98%E6%9C%BA%E2%80%9C%E9%87%91%E4%B9%8C%E2%80%9D%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B8",
+      "summary": "12月5日，记者提前探展，中国军号联动科幻IP“南天门计划”，推出新一代科幻战机“金乌”。该战机的1:1实体模型已组装完毕，于珠海国际航展中心首次亮相。",
+      "hot": 7039862,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "1e26a8f67adc8f6c"
+      "id": "ffac602852697cd9"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 10,
-      "title": "《没那么简单》版税16年前就入账6060万",
-      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87",
-      "summary": "12月4日，中国台湾歌手黄小琥透露自己几年前已实现财富自由。她还表示，代表作《没那么简单》版税16年前就已入账3亿台币（约合6060万人民币）。该歌曲于2009年发行，曾登顶台湾KTV热门点播榜。",
-      "hot": 6949280,
+      "title": "吴彦祖自曝患冒充者综合征",
+      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%BD%A6%E7%A5%96%E8%87%AA%E6%9B%9D%E6%82%A3%E5%86%92%E5%85%85%E8%80%85%E7%BB%BC%E5%90%88%E5%BE%81",
+      "summary": "近日，吴彦祖在节目《热浪之外2026》中坦言，自己存在 “冒充者综合征”。他并非科班出身，二十多岁才入行，曾面临台词有口音、不识中文，需要把剧本转成拼音等难题，长期陷入自我怀疑，担心自己难以突破瓶颈。",
+      "hot": 6950630,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "bb1f2204bc1c7170"
+      "id": "8b3697aff31dd5a4"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 11,
-      "title": "金融监管部门要求提前退保系谣言",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
-      "summary": "近日，网传监管部门安排第三方接管保单、协助提前退费是新型退保诈骗，监管不会代办退保，切勿转账。",
-      "hot": 6848102,
+      "title": "日常接触购物小票会致癌？谣言",
+      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80",
+      "summary": "近日，专家表示网传购物小票含双酚A致癌实为误解，日常接触不会达到有害剂量。双酚A在热敏纸中起显色作用且涂层有封闭性，仅在潮湿环境或汗手长时间握持时才有少量迁移，正常触摸不会对身体产生伤害，公众无需恐慌。",
+      "hot": 6856355,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "b25f2d60d12ded49"
+      "id": "71c308ef584a43f3"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 12,
-      "title": "中国游客接连失联 泰警方发保护措施",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94+%E6%B3%B0%E8%AD%A6%E6%96%B9%E5%8F%91%E4%BF%9D%E6%8A%A4%E6%8E%AA%E6%96%BD",
-      "summary": "泰国政府4日在总理府就近期多起中国游客在泰失踪失联事件举行新闻发布会，泰国国家警察总署在会上发布七项保护外国游客安全措施，涵盖入境前风险筛查、机场和交通沿线安保、旅游场所检查、边境管控等方面。",
-      "hot": 6759069,
+      "title": "隧道火灾多为烟熏致死 逃生者狂奔",
+      "url": "https://www.baidu.com/s?wd=%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E5%A4%9A%E4%B8%BA%E7%83%9F%E7%86%8F%E8%87%B4%E6%AD%BB+%E9%80%83%E7%94%9F%E8%80%85%E7%8B%82%E5%A5%94",
+      "summary": "12月4日23时59分，福建省宁德市吉坑隧道内发生火情。经初步调查，事故原因为一辆货车着火导致隧道内出现浓烟，大部分死者为烟熏致死。逃生者称在隧道内百米冲刺狂奔逃命。",
+      "hot": 6760151,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "b19cf28880ab5b08"
+      "id": "6f82cc5e736e9818"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 13,
-      "title": "金锣火腿肠被指发霉 监管部门介入",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E9%94%A3%E7%81%AB%E8%85%BF%E8%82%A0%E8%A2%AB%E6%8C%87%E5%8F%91%E9%9C%89+%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5",
-      "summary": "12月4日，南昌市新建区市监局望城分局回应称，已检查涉事超市并联系厂家提供发霉火腿肠检验报告，目前无法确定发霉原因。此前，南昌消费者方女士食用时发现半截金锣火腿肠大面积发霉，经协调获赔800元。金锣客服称出厂无质量问题，是否因流通包装破损需视实物判断。",
-      "hot": 6658526,
+      "title": "咱家战机根本看不够！美图来了",
+      "url": "https://www.baidu.com/s?wd=%E5%92%B1%E5%AE%B6%E6%88%98%E6%9C%BA%E6%A0%B9%E6%9C%AC%E7%9C%8B%E4%B8%8D%E5%A4%9F%EF%BC%81%E7%BE%8E%E5%9B%BE%E6%9D%A5%E4%BA%86",
+      "summary": "12月4日，第十六届中国国际航空航天博览会多型参展战机陆续开展适应性飞行训练，知道大家没看够，图集放送！",
+      "hot": 6660202,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "a1697f619a5638ab"
+      "id": "8df58f2a58ee124f"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 14,
-      "title": "哈尔滨清雪现场堪比大片",
-      "url": "https://www.baidu.com/s?wd=%E5%93%88%E5%B0%94%E6%BB%A8%E6%B8%85%E9%9B%AA%E7%8E%B0%E5%9C%BA%E5%A0%AA%E6%AF%94%E5%A4%A7%E7%89%87",
-      "summary": "12月4日，哈尔滨多地降雪，各区出动机械大军清雪，保障出行安全，现场被网友赞为“堪比大片”。",
-      "hot": 6565469,
+      "title": "小林制药毒保健品已致数百人死亡",
+      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "summary": "近期日本大阪大学团队研究显示，服用小林制药红曲保健品致肾损伤者中，仅约30%在初诊一年半后肾功能基本恢复。截至11月29日，受诊者合计3414人。此前在2024年初该产品被曝致消费者肾受损，死亡人数达数百人。",
+      "hot": 6563316,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "60ac0b9416e2ceb4"
+      "id": "6c72110a01ba356b"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 15,
-      "title": "唐嫣演技",
-      "url": "https://www.baidu.com/s?wd=%E5%94%90%E5%AB%A3%E6%BC%94%E6%8A%80",
-      "summary": "近日，唐嫣新剧《此刻的生活》开播后引发演技热议。律师李振武发文指出，公众人物需承受文艺批评，但不能脱离作品捏造事实或进行人身侮辱。同时其本人看后并未感觉唐嫣演技倒退。",
-      "hot": 6466731,
+      "title": "183舰正式亮相中国航展",
+      "url": "https://www.baidu.com/s?wd=183%E8%88%B0%E6%AD%A3%E5%BC%8F%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+      "summary": "12月5日上午，海军舷号183的055型导弹驱逐舰，靠泊珠海高栏港，正式亮相本届中国航展，开展舰艇开放活动。这不仅是183舰首次参加中国航展舰艇开放活动，也是人民海军055型导弹驱逐舰首次向公众开放。",
+      "hot": 6477173,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "7a9383c5c4157843"
+      "id": "37567895f24f7108"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 16,
-      "title": "妈妈以后两眼一睁就是包饺子",
-      "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E4%BB%A5%E5%90%8E%E4%B8%A4%E7%9C%BC%E4%B8%80%E7%9D%81%E5%B0%B1%E6%98%AF%E5%8C%85%E9%A5%BA%E5%AD%90",
-      "summary": "妈妈送饺子到孩子宿舍，暖心举动把室友的情绪价值直接拉满，室友当场亲切改口喊“妈”，秒变“好大儿”。这一幕被分享到网上，网友调侃：这下妈妈以后一睁眼就要包饺子了。",
-      "hot": 6368223,
+      "title": "李小龙女儿回顺德在父亲铜像前献花",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%B0%8F%E9%BE%99%E5%A5%B3%E5%84%BF%E5%9B%9E%E9%A1%BA%E5%BE%B7%E5%9C%A8%E7%88%B6%E4%BA%B2%E9%93%9C%E5%83%8F%E5%89%8D%E7%8C%AE%E8%8A%B1",
+      "summary": "近日，李小龙女儿李香凝回到祖籍地佛山顺德均安，在父亲铜像前献花。她先后参观了李小龙祖居、李氏宗祠及李小龙乐园，观看了佛山功夫表演，并向高达18.8米的世界最高李小龙铜像敬献鲜花，感叹“我回来啦”。",
+      "hot": 6377503,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "1663569ba436ca49"
+      "id": "3bb0ac1eb96d5836"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 17,
-      "title": "鬼鬼吴映洁自曝拍戏0邀约",
-      "url": "https://www.baidu.com/s?wd=%E9%AC%BC%E9%AC%BC%E5%90%B4%E6%98%A0%E6%B4%81%E8%87%AA%E6%9B%9D%E6%8B%8D%E6%88%8F0%E9%82%80%E7%BA%A6",
-      "summary": "12月4日，吴映洁在采访中自曝目前拍戏邀约为0，较多为实境节目邀约。她表示不排斥演妈妈，但拍戏已放弃不强求。",
-      "hot": 6288169,
+      "title": "福建宁德福鼎隧道火情已扑灭",
+      "url": "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%B7%B2%E6%89%91%E7%81%AD",
+      "summary": "2026年12月5日0时许，一辆重型半挂牵引车在沈海高速吉坑隧道内起火产生大量浓烟致人员被困。经搜救，共发现26名人员被困，其中22人确认无生命体征，4人被送医救治。目前火情已扑灭，事故调查等善后工作正有序开展，事故路段暂未恢复通行。",
+      "hot": 6275753,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "ad9bbc2a748a63cf"
+      "id": "3ff9ef464f6cee30"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 18,
-      "title": "AI写真风波 谢娜需要承担法律责任吗",
-      "url": "https://www.baidu.com/s?wd=AI%E5%86%99%E7%9C%9F%E9%A3%8E%E6%B3%A2+%E8%B0%A2%E5%A8%9C%E9%9C%80%E8%A6%81%E6%89%BF%E6%8B%85%E6%B3%95%E5%BE%8B%E8%B4%A3%E4%BB%BB%E5%90%97",
-      "summary": "12月2日，谢娜AI写真风波发酵，制作者当晚致歉下架。律师称其是否需要承担法律责任，取决于知情程度：如果指定参考原图、主导创作方向并最终审核发布的，可能需要承担连带责任；仅委托第三方制作且在收到权利方异议后第一时间下架图片的，责任更多在受托人方。",
-      "hot": 6178910,
+      "title": "仨孩子同天生日弟弟患白血病",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%A8%E5%AD%A9%E5%AD%90%E5%90%8C%E5%A4%A9%E7%94%9F%E6%97%A5%E5%BC%9F%E5%BC%9F%E6%82%A3%E7%99%BD%E8%A1%80%E7%97%85",
+      "summary": "河南张女士有三个孩子，大儿子上幼儿园，老二老三是去年出生的龙凤胎，三个孩子都是同一天生日。不幸的是，龙凤胎中的男孩如今被查出白血病。母亲称，发病不到半个月已花费近7万，无论怎样都会救孩子。",
+      "hot": 6177485,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "818ca9cb2a7cf06f"
+      "id": "a4ff04b760a71319"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 19,
-      "title": "吴彦祖回应2年前晒贾玲合影没修图",
-      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%BD%A6%E7%A5%96%E5%9B%9E%E5%BA%942%E5%B9%B4%E5%89%8D%E6%99%92%E8%B4%BE%E7%8E%B2%E5%90%88%E5%BD%B1%E6%B2%A1%E4%BF%AE%E5%9B%BE",
-      "summary": "近日，吴彦祖做客鲁豫的访谈节目，回应两年前晒出与贾玲未修图合影一事。他笑着表示，自己和太太拍照向来不修图，还问到贾玲是否会介意，鲁豫透露贾玲并不在意。",
-      "hot": 6080151,
+      "title": "已有车主收到特斯拉FSD推送",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B2%E6%9C%89%E8%BD%A6%E4%B8%BB%E6%94%B6%E5%88%B0%E7%89%B9%E6%96%AF%E6%8B%89FSD%E6%8E%A8%E9%80%81",
+      "summary": "",
+      "hot": 6081293,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "9cf6b1fbb98655e5"
+      "id": "0867f0a7f7b384af"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 20,
-      "title": "长期补维生素D会过量吗",
-      "url": "https://www.baidu.com/s?wd=%E9%95%BF%E6%9C%9F%E8%A1%A5%E7%BB%B4%E7%94%9F%E7%B4%A0D%E4%BC%9A%E8%BF%87%E9%87%8F%E5%90%97",
-      "summary": "近日，专家回应长期补维生素D会过量吗？长期补充并不等于过量，每日超大剂量且不监测才易中毒。应先查25-羟维生素D，遵医嘱调整剂量。",
-      "hot": 5991908,
+      "title": "特朗普回应美军F16坠毁",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E7%BE%8E%E5%86%9BF16%E5%9D%A0%E6%AF%81",
+      "summary": "当地时间12月4日，美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。美国总统特朗普回应此事称：飞行员获救且“状态很好”，战机坠毁原因暂不清楚。",
+      "hot": 5983624,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "4db3a1086058164f"
+      "id": "8de25f7054d57bc0"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 21,
-      "title": "老虎趴在栅栏前集体“吃瓜”",
-      "url": "https://www.baidu.com/s?wd=%E8%80%81%E8%99%8E%E8%B6%B4%E5%9C%A8%E6%A0%85%E6%A0%8F%E5%89%8D%E9%9B%86%E4%BD%93%E2%80%9C%E5%90%83%E7%93%9C%E2%80%9D",
-      "summary": "近日，栾川竹海野生动物园内，栅栏外发生游客吵架，园内老虎集体趴在栅栏前“吃瓜”看热闹。网友看后表示，老虎这一举动跟自家猫咪一模一样，感叹看热闹不分物种，甚至把纱窗顶坏了也要出去看。",
-      "hot": 5895060,
+      "title": "别让毛孩子的便利啃噬真孩子的权益",
+      "url": "https://www.baidu.com/s?wd=%E5%88%AB%E8%AE%A9%E6%AF%9B%E5%AD%A9%E5%AD%90%E7%9A%84%E4%BE%BF%E5%88%A9%E5%95%83%E5%99%AC%E7%9C%9F%E5%AD%A9%E5%AD%90%E7%9A%84%E6%9D%83%E7%9B%8A",
+      "summary": "近日，“狗试穿婴儿衣服后退货”话题引发热议。有评论指出，网友发帖“教学”将婴儿服给宠物试穿后退货的行为，不仅可能残留细菌威胁婴儿健康，且违背诚信原则、增加商家损耗。文章呼吁平台完善退货规则，强调爱宠有边界，别让宠物便利啃噬婴儿权益。",
+      "hot": 5886634,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "15166314cd5a30f9"
+      "id": "597ac1a53d6a24f8"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 22,
-      "title": "男子打工感染病菌去世已被认定工亡",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%89%93%E5%B7%A5%E6%84%9F%E6%9F%93%E7%97%85%E8%8F%8C%E5%8E%BB%E4%B8%96%E5%B7%B2%E8%A2%AB%E8%AE%A4%E5%AE%9A%E5%B7%A5%E4%BA%A1",
-      "summary": "河北55岁男子张伟在食品公司务工，感染猪链球菌不幸离世。此前公司不认可劳动关系并多次诉讼，诉讼被驳回后，保定市人社局认定其为工亡。公司对该认定存疑，家属表示将依法依规按标准索赔。",
-      "hot": 5805612,
+      "title": "“雷神”扮演者参加活动时遇袭",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9B%B7%E7%A5%9E%E2%80%9D%E6%89%AE%E6%BC%94%E8%80%85%E5%8F%82%E5%8A%A0%E6%B4%BB%E5%8A%A8%E6%97%B6%E9%81%87%E8%A2%AD",
+      "summary": "据澳大利亚广播公司报道，澳大利亚演员、影视角色“雷神”扮演者克里斯·海姆斯沃斯12月4日在一次活动上遭遇一名男子袭击，该男子被安保人员及时拦下并制服。当地警方称，该男子27岁，被控犯有扰乱公共秩序罪，他将于明年1月4日出庭受审。",
+      "hot": 5792477,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "4f6690d36829fd67"
+      "id": "3bea0dcc97af70d8"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 23,
-      "title": "九阳股份否认收购腾讯阿里",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%9D%E9%98%B3%E8%82%A1%E4%BB%BD%E5%90%A6%E8%AE%A4%E6%94%B6%E8%B4%AD%E8%85%BE%E8%AE%AF%E9%98%BF%E9%87%8C",
-      "summary": "12月4日，针对网传九阳股份计划收购腾讯、阿里的消息，公司在互动平台回应，不存在相关收购事宜。公司将继续聚焦小家电主业，提醒投资者理性甄别传闻，防范投资风险。",
-      "hot": 5706177,
+      "title": "男子自测HIV阳性隐瞒7年 母亲崩溃",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%87%AA%E6%B5%8BHIV%E9%98%B3%E6%80%A7%E9%9A%90%E7%9E%927%E5%B9%B4+%E6%AF%8D%E4%BA%B2%E5%B4%A9%E6%BA%83",
+      "summary": "今年7月，山东济南一名31岁男子因言语含糊、走路不稳被送入医院，最终确诊为进行性多灶性脑白质病重症。此前，该男子7年前自测出HIV阳性，因心理逃避向父母隐瞒且未接受治疗，导致免疫系统持续遭破坏，母亲得知病情后当场崩溃痛哭。",
+      "hot": 5697313,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "f3c06fa41ee794c1"
+      "id": "05a0721c38eb824c"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 24,
-      "title": "50岁公安局长因公殉职 捐献器官救人",
-      "url": "https://www.baidu.com/s?wd=50%E5%B2%81%E5%85%AC%E5%AE%89%E5%B1%80%E9%95%BF%E5%9B%A0%E5%85%AC%E6%AE%89%E8%81%8C+%E6%8D%90%E7%8C%AE%E5%99%A8%E5%AE%98%E6%95%91%E4%BA%BA",
-      "summary": "广西壮族自治区桂林市龙胜各族自治县人民政府副县长、县公安局党委书记、局长彭国金在工作期间突发疾病，经全力抢救无效，于2026年12月2日10时03分不幸离世，生命永远定格在50岁。离世后，其家属在红十字会见证下完成器官捐献，为等待救治的患者送去生的希望。",
-      "hot": 5614328,
+      "title": "村民捡到长着猴脸的幼鸟",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%91%E6%B0%91%E6%8D%A1%E5%88%B0%E9%95%BF%E7%9D%80%E7%8C%B4%E8%84%B8%E7%9A%84%E5%B9%BC%E9%B8%9F",
+      "summary": "近日，湖北一名村民在田间发现一只幼鸟，长着特别的“猴脸”，随即送至派出所。民警联系野生动物保护站鉴定，确认它是国家二级保护动物草鸮，俗称“猴面鹰”。目前，小家伙已交由专业人员悉心照料。",
+      "hot": 5610901,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "54dee79101785a35"
+      "id": "a17285149c6fc51f"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 25,
-      "title": "特斯拉FSD在华推送",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9C%A8%E5%8D%8E%E6%8E%A8%E9%80%81",
-      "summary": "最新消息，特斯拉已面向中国大陆分批次推送售价6.4万元的“特斯拉辅助驾驶”功能。当前官网已下架EAP购买入口，仅保留该套件。该功能属L2级辅助驾驶，需驾驶员保持监管，且目前仅适配搭载AI4硬件车型。",
-      "hot": 5526072,
+      "title": "逼黄仁勋“指鹿为马” 俩美政客被扒",
+      "url": "https://www.baidu.com/s?wd=%E9%80%BC%E9%BB%84%E4%BB%81%E5%8B%8B%E2%80%9C%E6%8C%87%E9%B9%BF%E4%B8%BA%E9%A9%AC%E2%80%9D+%E4%BF%A9%E7%BE%8E%E6%94%BF%E5%AE%A2%E8%A2%AB%E6%89%92",
+      "summary": "自12月1日以来，美国国会议员穆勒纳尔和班克斯多次逼迫英伟达CEO黄仁勋抹黑中国新疆，黄以不了解情况打太极回应。此前，外国网民与媒体核查发现，两人从未去过新疆，其逼迫他人“指鹿为马”的行径被批系虚伪作秀与双标表演。",
+      "hot": 5505154,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "5ae7edeb16ccc4ae"
+      "id": "3a652529a3fab81d"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 26,
-      "title": "《复联5》IMAX票价破200元",
-      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8BIMAX%E7%A5%A8%E4%BB%B7%E7%A0%B4200%E5%85%83",
-      "summary": "目前《复仇者联盟5》已开启预售，票房突破3000万。北京、上海等地激光IMAX首映场票价普遍在199元至219元，热门座位开售即近满座；临沂、邢台等地普通场则低至13.9元起售，同一部电影差价悬殊。",
-      "hot": 5424095,
+      "title": "霍启山娜然婚礼邀请函正式公开",
+      "url": "https://www.baidu.com/s?wd=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E9%82%80%E8%AF%B7%E5%87%BD%E6%AD%A3%E5%BC%8F%E5%85%AC%E5%BC%80",
+      "summary": "日前，港媒发布霍启山与娜然的婚礼媒体邀请函，两人定于2026年12月12日在香港君悦酒店举行私人结婚酒宴。新人不会到酒店正门接受媒体拍摄，官方照片将统一发放。",
+      "hot": 5421931,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "170c24792c0c9335"
+      "id": "e04d36d254de5f17"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 27,
-      "title": "安徽省委原书记卢荣景逝世",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E5%8D%A2%E8%8D%A3%E6%99%AF%E9%80%9D%E4%B8%96",
-      "summary": "中国共产党的优秀党员、忠诚的共产主义战士，中共安徽省委原书记、省政协原主席卢荣景同志，因病医治无效，于2026年12月4日14时18分在合肥逝世，享年94岁。",
-      "hot": 5326288,
+      "title": "男孩本想耍帅 结果出了洋相",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%A9%E6%9C%AC%E6%83%B3%E8%80%8D%E5%B8%85+%E7%BB%93%E6%9E%9C%E5%87%BA%E4%BA%86%E6%B4%8B%E7%9B%B8",
+      "summary": "近日，河南一男孩本想耍帅，结果一拳下去自己反被“打”，一次主动换来一生内向。",
+      "hot": 5315938,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "9921c5949f2ebeb6"
+      "id": "3acc7fbd212304a2"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 28,
-      "title": "延长义务教育年限 向前延还是向后延",
-      "url": "https://www.baidu.com/s?wd=%E5%BB%B6%E9%95%BF%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%B9%B4%E9%99%90+%E5%90%91%E5%89%8D%E5%BB%B6%E8%BF%98%E6%98%AF%E5%90%91%E5%90%8E%E5%BB%B6",
-      "summary": "12月4日，教育部发布基础教育高质量发展意见，提出探索延长义务教育年限，专家认为向下延伸学前一年可行性更高，同时要扩普高学位、扭转唯分数导向，重视体美劳课程建设。",
-      "hot": 5224989,
+      "title": "蔡天凤案凶器曝光：包含一把大铁锤",
+      "url": "https://www.baidu.com/s?wd=%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%87%B6%E5%99%A8%E6%9B%9D%E5%85%89%EF%BC%9A%E5%8C%85%E5%90%AB%E4%B8%80%E6%8A%8A%E5%A4%A7%E9%93%81%E9%94%A4",
+      "summary": "12月4日，香港高等法院裁决蔡天凤前夫一家三人谋杀罪成，均被判终身监禁，法官称本案是“屠杀”。案件完结后警方当日将证物运走，包括有血迹的手袋、行凶铁锤及怀疑处理尸骸的汤煲。此前，蔡天凤于2023年2月失踪，警方其后寻获其部分遗体并拘捕涉案人。",
+      "hot": 5241482,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "2125bb46072f9d85"
+      "id": "b0c88aa5f2be8507"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 29,
-      "title": "男子洗手池里画出《西游记》",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%B4%97%E6%89%8B%E6%B1%A0%E9%87%8C%E7%94%BB%E5%87%BA%E3%80%8A%E8%A5%BF%E6%B8%B8%E8%AE%B0%E3%80%8B",
-      "summary": "近日，沙画师张明聪在洗手池画出《西游记》主题水中水墨画，未画猴子特留想象空间，惊艳众多网友。",
-      "hot": 5120301,
+      "title": "AI交易遭重创 英伟达甲骨文暴跌",
+      "url": "https://www.baidu.com/s?wd=AI%E4%BA%A4%E6%98%93%E9%81%AD%E9%87%8D%E5%88%9B+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%94%B2%E9%AA%A8%E6%96%87%E6%9A%B4%E8%B7%8C",
+      "summary": "当地时间周五，受美国11月非农数据远不及预期及AI股压力加剧影响，美股三大股指下挫。AI交易遭重创，因内控缺陷英伟达推迟提交10-Q文件引发担忧，暴跌近8%；甲骨文重挫9.42%，比特币跌破5万美元。",
+      "hot": 5146473,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "db64b9009832710d"
+      "id": "4f8edbab8e3df658"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 30,
-      "title": "币圈“末日”的锅量子计算替AI背了吗",
-      "url": "https://www.baidu.com/s?wd=%E5%B8%81%E5%9C%88%E2%80%9C%E6%9C%AB%E6%97%A5%E2%80%9D%E7%9A%84%E9%94%85%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E6%9B%BFAI%E8%83%8C%E4%BA%86%E5%90%97",
-      "summary": "12月3日，比特币创两年新低，市场将币圈“末日”的锅甩给量子计算。后量子密码专家刘哲称无即时威胁，认为量子计算替AI背了锅，AI冲击或更早。",
-      "hot": 5024346,
+      "title": "中国乘客称遭美联航强行换座",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B9%98%E5%AE%A2%E7%A7%B0%E9%81%AD%E7%BE%8E%E8%81%94%E8%88%AA%E5%BC%BA%E8%A1%8C%E6%8D%A2%E5%BA%A7",
+      "summary": "2026年11月，美联航一班航班上，中国头等舱乘客被要求为故障座位旅客让座，乘客要求先退款再配合，却遭到机组人员施压，被要求换座或下机。事后航司只发放 300 美元积分，未退还票价差价。",
+      "hot": 5029428,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "637498ea7219aa64"
+      "id": "10f4f8989512ad5f"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 31,
-      "title": "中关村营业收入突破10万亿元",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B3%E6%9D%91%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E7%AA%81%E7%A0%B410%E4%B8%87%E4%BA%BF%E5%85%83",
+      "title": "巴菲特已下葬 地点未知",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%B7%B2%E4%B8%8B%E8%91%AC+%E5%9C%B0%E7%82%B9%E6%9C%AA%E7%9F%A5",
       "summary": "",
-      "hot": 4951469,
+      "hot": 4939909,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "31b346436b2eafec"
+      "id": "f485f5de59da2063"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 32,
-      "title": "新郎骑马迎亲 新娘乘八抬大轿出嫁",
-      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E9%83%8E%E9%AA%91%E9%A9%AC%E8%BF%8E%E4%BA%B2+%E6%96%B0%E5%A8%98%E4%B9%98%E5%85%AB%E6%8A%AC%E5%A4%A7%E8%BD%BF%E5%87%BA%E5%AB%81",
-      "summary": "近日一场中式传统婚礼引发关注，新郎骑马迎亲，神采飞扬，新娘坐着八抬大轿出嫁，仪式氛围感十足，不少网友感叹，这便是鲜衣怒马少年郎。",
-      "hot": 4837577,
+      "title": "河南这轮雨雪到底有多大",
+      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E8%BF%99%E8%BD%AE%E9%9B%A8%E9%9B%AA%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%A4%A7",
+      "summary": "12月5日起，未来三天河南将出现大范围雨雪天气，高海拔山区有冻雨或冰粒。受冷空气持续影响，河南大部气温将下降8至10℃，东南部降温可达14℃以上，公众需注意防范道路结冰及大风对出行的不利影响。",
+      "hot": 4844584,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "0ed325b3959b292c"
+      "id": "02bd5277617d56bd"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 33,
-      "title": "纪凌尘回应网友提议演巩俐儿子",
-      "url": "https://www.baidu.com/s?wd=%E7%BA%AA%E5%87%8C%E5%B0%98%E5%9B%9E%E5%BA%94%E7%BD%91%E5%8F%8B%E6%8F%90%E8%AE%AE%E6%BC%94%E5%B7%A9%E4%BF%90%E5%84%BF%E5%AD%90",
-      "summary": "近日，巩俐首部电视剧官宣，网友提议由纪凌尘出演剧中35岁智力相当于7岁的儿子角色。对此，纪凌尘幽默回应称“有一点心动，真演好拿影帝你又不乐意”，逗乐网友。",
-      "hot": 4750059,
+      "title": "美议员吐槽：黄仁勋事件纯属小题大做",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%AE%AE%E5%91%98%E5%90%90%E6%A7%BD%EF%BC%9A%E9%BB%84%E4%BB%81%E5%8B%8B%E4%BA%8B%E4%BB%B6%E7%BA%AF%E5%B1%9E%E5%B0%8F%E9%A2%98%E5%A4%A7%E5%81%9A",
+      "summary": "针对黄仁勋事件，美议员发表评论认为，外界对此大做文章纯属小题大做。其表示相关芯片仅以几美分白菜价甩卖，且中国自己也能造出这些东西，直言此事完全是没事找事。",
+      "hot": 4741692,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "5a91a1ef9ab687ba"
+      "id": "ecb5787ae0eb86a4"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 34,
-      "title": "世锦赛女子1500米自由泳：李冰洁铜牌",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%96%E9%94%A6%E8%B5%9B%E5%A5%B3%E5%AD%901500%E7%B1%B3%E8%87%AA%E7%94%B1%E6%B3%B3%EF%BC%9A%E6%9D%8E%E5%86%B0%E6%B4%81%E9%93%9C%E7%89%8C",
-      "summary": "",
-      "hot": 4667294,
+      "title": "英法乌等约40国达成共识",
+      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E6%B3%95%E4%B9%8C%E7%AD%89%E7%BA%A640%E5%9B%BD%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+      "summary": "当地时间4日，法国和英国在巴黎联合举办会议，商讨进一步打击俄罗斯“影子舰队”的措施，乌克兰、波兰、西班牙等约40个国家以及欧盟参会。此次会议达成共识，将加强对俄罗斯“影子舰队”船只的拦截力度。",
+      "hot": 4657700,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "141a424cfea97ecb"
+      "id": "439b081ce4586b8e"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 35,
-      "title": "智力1岁女孩妈妈回应不生二胎",
-      "url": "https://www.baidu.com/s?wd=%E6%99%BA%E5%8A%9B1%E5%B2%81%E5%A5%B3%E5%AD%A9%E5%A6%88%E5%A6%88%E5%9B%9E%E5%BA%94%E4%B8%8D%E7%94%9F%E4%BA%8C%E8%83%8E",
-      "summary": "近日，智力1岁女孩妮妮的妈妈回应不生二胎。她表示丈夫称只要她健康就行，两人现相互扶持。此前夫妻常因琐事生气打架，但妮妮生病后丈夫改变最多，目前两人重心放在孩子康复上，并抱有康复希望。",
-      "hot": 4552162,
+      "title": "现场欢呼！福建舰“航母三件套”亮相",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%B0%E5%9C%BA%E6%AC%A2%E5%91%BC%EF%BC%81%E7%A6%8F%E5%BB%BA%E8%88%B0%E2%80%9C%E8%88%AA%E6%AF%8D%E4%B8%89%E4%BB%B6%E5%A5%97%E2%80%9D%E4%BA%AE%E7%9B%B8",
+      "summary": "目前，参加第16届中国航展的福建舰“航母三件套”——海军舰载机歼-35、歼-15T、空警-600首次同框亮相并开展针对性训练，引发现场欢呼。它们将在飞行表演环节以空中编队方式进行通场飞行。",
+      "hot": 4550105,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "1965ec41d3019c17"
+      "id": "794faa5fc0acd476"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 36,
-      "title": "那威家属发布讣告",
-      "url": "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E5%AE%B6%E5%B1%9E%E5%8F%91%E5%B8%83%E8%AE%A3%E5%91%8A",
+      "title": "老师分享女生一定要听的5条法则",
+      "url": "https://www.baidu.com/s?wd=%E8%80%81%E5%B8%88%E5%88%86%E4%BA%AB%E5%A5%B3%E7%94%9F%E4%B8%80%E5%AE%9A%E8%A6%81%E5%90%AC%E7%9A%845%E6%9D%A1%E6%B3%95%E5%88%99",
       "summary": "",
-      "hot": 4477569,
+      "hot": 4471476,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "191231667a94c771"
+      "id": "aa9e37bfb3a48ce4"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 37,
-      "title": "河南洛阳降水预报图全黑",
-      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E6%B4%9B%E9%98%B3%E9%99%8D%E6%B0%B4%E9%A2%84%E6%8A%A5%E5%9B%BE%E5%85%A8%E9%BB%91",
-      "summary": "12月4日起我国中东部迎来大范围雨雪，河南洛阳4日夜间至8日持续雨雪降温，7至8日有中到大雪、局部暴雪，预报图近乎全黑。",
-      "hot": 4355337,
+      "title": "狂揽近800万元？赵露思卖耳机赚翻了",
+      "url": "https://www.baidu.com/s?wd=%E7%8B%82%E6%8F%BD%E8%BF%91800%E4%B8%87%E5%85%83%EF%BC%9F%E8%B5%B5%E9%9C%B2%E6%80%9D%E5%8D%96%E8%80%B3%E6%9C%BA%E8%B5%9A%E7%BF%BB%E4%BA%86",
+      "summary": "12月2日晚，演员赵露思创办的生活方式品牌ROSYDOEDIAN推出售价79.9元的有线耳机盲盒。12月4日，记者查询其抖音旗舰店发现，该商品显示销量已达10万份，按单盒售价粗略测算，单渠道商品金额近800万元。",
+      "hot": 4385446,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "9b8c96c1ad74eba6"
+      "id": "67723c1f3ac48203"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 38,
-      "title": "绝味不只想卖鸭脖",
-      "url": "https://www.baidu.com/s?wd=%E7%BB%9D%E5%91%B3%E4%B8%8D%E5%8F%AA%E6%83%B3%E5%8D%96%E9%B8%AD%E8%84%96",
-      "summary": "12月2日，绝味食品拟斥资约2.21亿元收购廖记棒棒鸡控制权。叠加今年开出的新鲜零食店，绝味不只想卖鸭脖。",
-      "hot": 4265984,
+      "title": "浴霸安全使用年限最多8年",
+      "url": "https://www.baidu.com/s?wd=%E6%B5%B4%E9%9C%B8%E5%AE%89%E5%85%A8%E4%BD%BF%E7%94%A8%E5%B9%B4%E9%99%90%E6%9C%80%E5%A4%9A8%E5%B9%B4",
+      "summary": "近日，一女子开浴霸不到2分钟便起火，消防查明火灾系电器线路故障引发。消防提醒，涉事浴霸已使用8年，超期应更换；浴霸安全使用年限仅6至8年，洗澡前需提前10至15分钟预热，过程中不能频繁开关。",
+      "hot": 4273542,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "267352d513a2995f"
+      "id": "2362ecca6c76814c"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 39,
-      "title": "俄罗斯一处核中心发生严重意外",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E5%A4%84%E6%A0%B8%E4%B8%AD%E5%BF%83%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96",
-      "summary": "当地时间3日傍晚，俄罗斯下诺夫哥罗德州萨罗夫市核中心生产区域在进行计划内作业时发生一起“后果严重的意外情况”。当天稍晚时，该机构新闻处发布最新通报称，根据核实后的信息，相关情况发生在研究所的非核生产厂区，造成人员死亡。事故未对涉及裂变材料的设施构成威胁。",
-      "hot": 4189102,
+      "title": "香港3岁男童流感病逝",
+      "url": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF3%E5%B2%81%E7%94%B7%E7%AB%A5%E6%B5%81%E6%84%9F%E7%97%85%E9%80%9D",
+      "summary": "12月3日，香港卫生署卫生防护中心通报，一名3岁男童感染甲流并发哮喘等，留医一个多月后于当日不治。此前，该男童于10月20日起发烧咳嗽，22日恶化入屯门医院，潜伏期内曾到美国且未接种疫苗。官方呼吁家长尽快安排儿童接种流感疫苗。",
+      "hot": 4172153,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "56b34b8d91339b62"
+      "id": "e6ad8655b183ab2e"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 40,
-      "title": "何必要求“巩俐”们画地为牢",
-      "url": "https://www.baidu.com/s?wd=%E4%BD%95%E5%BF%85%E8%A6%81%E6%B1%82%E2%80%9C%E5%B7%A9%E4%BF%90%E2%80%9D%E4%BB%AC%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2",
-      "summary": "近日，巩俐官宣首演电视剧，有人指其自降身价。评论称大屏小屏不分贵贱，何必要求“巩俐”们画地为牢，真正顶级的是好作品。",
-      "hot": 4070129,
+      "title": "男孩在摊前跳舞逗妈妈开心",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%A9%E5%9C%A8%E6%91%8A%E5%89%8D%E8%B7%B3%E8%88%9E%E9%80%97%E5%A6%88%E5%A6%88%E5%BC%80%E5%BF%83",
+      "summary": "",
+      "hot": 4061892,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "90fd24dfb2705f43"
+      "id": "c9f483a4379126a5"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 41,
-      "title": "00后老板发福利：生1个奖1万",
-      "url": "https://www.baidu.com/s?wd=00%E5%90%8E%E8%80%81%E6%9D%BF%E5%8F%91%E7%A6%8F%E5%88%A9%EF%BC%9A%E7%94%9F1%E4%B8%AA%E5%A5%961%E4%B8%87",
-      "summary": "近日，河南许昌一名00后老板发福利：生1个奖1万、生10个奖10万。相关视频获张雪机车创始人张雪点赞后，他已订5台机车年底奖励优秀员工。",
-      "hot": 3983708,
+      "title": "多名中国公民在马拉维被捕",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%9C%A8%E9%A9%AC%E6%8B%89%E7%BB%B4%E8%A2%AB%E6%8D%95",
+      "summary": "近日有多名中国公民因涉嫌在马拉维参与非法采矿活动而被捕。12月5日，中国驻马拉维大使馆发文提醒中国公民和企业切勿从事非法采矿活动。马拉维政府近年来加大打击非法矿产走私力度，全面禁止原矿出口，违规者面临高额罚金甚至监禁。",
+      "hot": 3975813,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "3e76e0436df1bcf6"
+      "id": "e0654a741338ec7f"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 42,
-      "title": "篮球场上“德鲁大姨”惊呆观众",
-      "url": "https://www.baidu.com/s?wd=%E7%AF%AE%E7%90%83%E5%9C%BA%E4%B8%8A%E2%80%9C%E5%BE%B7%E9%B2%81%E5%A4%A7%E5%A7%A8%E2%80%9D%E6%83%8A%E5%91%86%E8%A7%82%E4%BC%97",
-      "summary": "近日，篮球场上“德鲁大姨”惊呆观众。本人回应称自己出生于1996年，平时在家带小孩，并非保洁。她热爱篮球，已经坚持打球十二年。",
-      "hot": 3880089,
+      "title": "辽宁男子将22辆自行车扔河里被刑拘",
+      "url": "https://www.baidu.com/s?wd=%E8%BE%BD%E5%AE%81%E7%94%B7%E5%AD%90%E5%B0%8622%E8%BE%86%E8%87%AA%E8%A1%8C%E8%BD%A6%E6%89%94%E6%B2%B3%E9%87%8C%E8%A2%AB%E5%88%91%E6%8B%98",
+      "summary": "",
+      "hot": 3898185,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "8267add010ed8fe3"
+      "id": "630c504b5b9dbc53"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 43,
-      "title": "山东黑猩猩爱上煎饼卷大葱",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E9%BB%91%E7%8C%A9%E7%8C%A9%E7%88%B1%E4%B8%8A%E7%85%8E%E9%A5%BC%E5%8D%B7%E5%A4%A7%E8%91%B1",
-      "summary": "果然是一方水土养一方猩！山东一家动物园黑猩猩爱上煎饼卷大葱。据园区保育员介绍，大葱营养丰富，黑猩猩非常喜欢吃，适量投喂大葱能够帮助动物提升抵抗力，预防感冒。",
-      "hot": 3806543,
+      "title": "自动瞄准击发！中国新枪堪比“外挂”",
+      "url": "https://www.baidu.com/s?wd=%E8%87%AA%E5%8A%A8%E7%9E%84%E5%87%86%E5%87%BB%E5%8F%91%EF%BC%81%E4%B8%AD%E5%9B%BD%E6%96%B0%E6%9E%AA%E5%A0%AA%E6%AF%94%E2%80%9C%E5%A4%96%E6%8C%82%E2%80%9D",
+      "summary": "目前，我国自主研发的新一代智能化枪械亮相中国航展。该枪械可在视窗内自动捕捉、识别并锁定目标，无需射手精准瞄准。其枪管可进行360度微调并自动击发，同时集成了战场探测功能。",
+      "hot": 3788770,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "3e7c3f113f9b86cb"
+      "id": "10321a066fb3da20"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 44,
-      "title": "上《后会友期》的医生火了 号被挂满",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E3%80%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E3%80%8B%E7%9A%84%E5%8C%BB%E7%94%9F%E7%81%AB%E4%BA%86+%E5%8F%B7%E8%A2%AB%E6%8C%82%E6%BB%A1",
-      "summary": "近日，中医丁晓在《后会友期》节目中点评厉娜、许飞走红，其近一周号源已被挂满。丁晓本人回应称，不认识节目嘉宾，对她们的纠葛完全不知情。",
-      "hot": 3685646,
+      "title": "当心熬夜让皮质醇代谢紊乱",
+      "url": "https://www.baidu.com/s?wd=%E5%BD%93%E5%BF%83%E7%86%AC%E5%A4%9C%E8%AE%A9%E7%9A%AE%E8%B4%A8%E9%86%87%E4%BB%A3%E8%B0%A2%E7%B4%8A%E4%B9%B1",
+      "summary": "",
+      "hot": 3689345,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "05a9278ea777cc10"
+      "id": "17b1b00eebefa4f7"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 45,
-      "title": "杭州警方通报一警员处理事故时受伤",
-      "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E4%B8%80%E8%AD%A6%E5%91%98%E5%A4%84%E7%90%86%E4%BA%8B%E6%95%85%E6%97%B6%E5%8F%97%E4%BC%A4",
-      "summary": "12月4日，杭州市公安局交通管理支队发布警情通报：2026年12月4日12时18分许，杭州清江路发生交通事故，撞伤正在处置事故的一名警员与驾驶员。相关部门迅速到场处置，两名伤者生命体征平稳，肇事司机已被控制，已排除酒驾、毒驾，事故原因仍在调查。",
-      "hot": 3614175,
+      "title": "女孩恋爱三年分手被“仅退款”",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E6%81%8B%E7%88%B1%E4%B8%89%E5%B9%B4%E5%88%86%E6%89%8B%E8%A2%AB%E2%80%9C%E4%BB%85%E9%80%80%E6%AC%BE%E2%80%9D",
+      "summary": "最近，广东女孩小梅恋爱3年分手后遭前男友起诉，被索回2.6万元。男方称微信转账备注“工资缴存”系代管。小梅称两人共同开销及亲密付已超额支出。律师解读，转账备注属重要证据，日常情感赠与无需返还，但附婚姻条件的大额支出法院支持返还。",
+      "hot": 3604446,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "bbb2252295cfc525"
+      "id": "b89fc8993aee8fff"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 46,
-      "title": "混团世界杯看球最认真的小朋友在这",
-      "url": "https://www.baidu.com/s?wd=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E7%9C%8B%E7%90%83%E6%9C%80%E8%AE%A4%E7%9C%9F%E7%9A%84%E5%B0%8F%E6%9C%8B%E5%8F%8B%E5%9C%A8%E8%BF%99",
-      "summary": "近日，成都混团世界杯赛场，有位小朋友全程认真观赛，还在一旁帮忙捡球，陪着国乒队员冲击冠军。",
-      "hot": 3530078,
+      "title": "055型导弹驱逐舰上新啦",
+      "url": "https://www.baidu.com/s?wd=055%E5%9E%8B%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E4%B8%8A%E6%96%B0%E5%95%A6",
+      "summary": "海军舷号183的055型导弹驱逐舰已靠泊珠海高栏港，亮相第十六届中国国际航空航天博览会，并将开展舰艇开放活动。",
+      "hot": 3496498,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "f39abf28c166ace4"
+      "id": "133388eb37ebc78b"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 47,
-      "title": "《复联5》预售票房破5000万",
-      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E9%A2%84%E5%94%AE%E7%A5%A8%E6%88%BF%E7%A0%B45000%E4%B8%87",
-      "summary": "",
-      "hot": 3401411,
+      "title": "183舰将首次向公众开放",
+      "url": "https://www.baidu.com/s?wd=183%E8%88%B0%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E5%85%AC%E4%BC%97%E5%BC%80%E6%94%BE",
+      "summary": "12月5日上午，由海军湖北舰、黄山舰183舰组成的舰艇编队抵达广东珠海参加第十六届中国航展。其中，新批次055型万吨大驱183舰不仅首次参加航展舰艇开放活动，也是人民海军055型导弹驱逐舰首次向公众开放。",
+      "hot": 3412418,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "caa25c745f0686ff"
+      "id": "f28db0862382e760"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 48,
-      "title": "黄仁勋听证会遭炮轰 特朗普声援",
-      "url": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E9%81%AD%E7%82%AE%E8%BD%B0+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E6%8F%B4",
-      "summary": "当地时间12月3日，黄仁勋出席美国国会参议院听证会，就人工智能与芯片出口管制接受质询，遭两党议员轮番炮轰，民主党参议员沃伦指责他向美国公众撒谎。特朗普随后在社交媒体发文抨击沃伦，声援黄仁勋。",
-      "hot": 3299989,
+      "title": "刘冲就《VOGUE》编辑挂人事件道歉",
+      "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%86%B2%E5%B0%B1%E3%80%8AVOGUE%E3%80%8B%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89",
+      "summary": "12月5日，《VOGUE》中国版主编刘冲发文，就旗下编辑将一名大三学生的求职邮件公开挂网、并配文“扶贫中”引众怒一事道歉，称将严肃处理相关问题、整改团队管理，并邀请涉事学生前来实习，涉事编辑也已道歉。",
+      "hot": 3338154,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "72067604f29a2e34"
+      "id": "30d3f8c217abe486"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 49,
-      "title": "河南封丘通报医院暗藏代孕手术室",
-      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E5%B0%81%E4%B8%98%E9%80%9A%E6%8A%A5%E5%8C%BB%E9%99%A2%E6%9A%97%E8%97%8F%E4%BB%A3%E5%AD%95%E6%89%8B%E6%9C%AF%E5%AE%A4",
-      "summary": "12月4日，河南封丘县联合调查组通报“一医院被指暗藏代孕手术室”调查进展。目前，公安机关已对相关涉案人员采取刑事强制措施，涉案医院已停业，案件正全力侦办。此前，有媒体曝出封丘和谐医院藏有代孕机构地下手术室，有5名外聘医务人员参与。",
-      "hot": 3197575,
+      "title": "抢先看传说中的“找航母神器”",
+      "url": "https://www.baidu.com/s?wd=%E6%8A%A2%E5%85%88%E7%9C%8B%E4%BC%A0%E8%AF%B4%E4%B8%AD%E7%9A%84%E2%80%9C%E6%89%BE%E8%88%AA%E6%AF%8D%E7%A5%9E%E5%99%A8%E2%80%9D",
+      "summary": "2026珠海航展，我国自主打造的彩虹-7隐形无人机将再度亮相。该机机长10米、翼展27余米，定位为高空高速查打一体无人机，具备强隐身与突防能力。此前，它于2018年作为概念模型展出，去年顺利完成首飞。",
+      "hot": 3230815,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "6813b07a58105077"
+      "id": "3fe222e5752fc5f8"
     },
     {
       "source": "baidu",
       "kind": "hot",
       "rank": 50,
-      "title": "国产轻型双模态战斗机惊艳亮相",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E8%BD%BB%E5%9E%8B%E5%8F%8C%E6%A8%A1%E6%80%81%E6%88%98%E6%96%97%E6%9C%BA%E6%83%8A%E8%89%B3%E4%BA%AE%E7%9B%B8",
-      "summary": "",
-      "hot": 3107167,
+      "title": "“尔滨”不光宠人还宠麻雀",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%94%E6%BB%A8%E2%80%9D%E4%B8%8D%E5%85%89%E5%AE%A0%E4%BA%BA%E8%BF%98%E5%AE%A0%E9%BA%BB%E9%9B%80",
+      "summary": "近日，哈尔滨一棵用真面包做的“面包树”火了。设计师表示，每年都会把列巴更换两三批，怕小麻雀咬不动，还在面包上提前开好了孔。网友：最冷的地方，有最暖的温度。",
+      "hot": 3140269,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "2f07c8eea6a902fb"
+      "id": "6dab8c130584f668"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 1,
-      "title": "小林制药毒保健品已致数百人死亡",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23",
+      "title": "宁德福鼎隧道事故致26死",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E8%87%B426%E6%AD%BB%23",
       "summary": "",
-      "hot": 94509,
+      "hot": 3859536,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "3d2c9016c33b7bba"
+      "id": "31790d39ca0a44f4"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 2,
-      "title": "网友找芒果tv退会员费",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E6%89%BE%E8%8A%92%E6%9E%9Ctv%E9%80%80%E4%BC%9A%E5%91%98%E8%B4%B9%23",
+      "title": "华人厨师遭美未成年围殴身亡",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23",
       "summary": "",
-      "hot": 91357,
+      "hot": 1143753,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "8efd792c5c370e0c"
+      "id": "081dc3b776d21f5b"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 3,
-      "title": "智慧物流助力快递业驶上发展快车道",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E6%85%A7%E7%89%A9%E6%B5%81%E5%8A%A9%E5%8A%9B%E5%BF%AB%E9%80%92%E4%B8%9A%E9%A9%B6%E4%B8%8A%E5%8F%91%E5%B1%95%E5%BF%AB%E8%BD%A6%E9%81%93%23",
+      "title": "中国人好好吃饭被全世界看到了",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%E8%A2%AB%E5%85%A8%E4%B8%96%E7%95%8C%E7%9C%8B%E5%88%B0%E4%BA%86%23",
       "summary": "",
-      "hot": 60477,
+      "hot": 1120960,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "066a25deeb65f129"
+      "id": "1d920aab7dceef65"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 4,
-      "title": "抖音商城年终狂欢季好券超省心",
-      "url": "https://s.weibo.com/weibo?q=%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E%E5%B9%B4%E7%BB%88%E7%8B%82%E6%AC%A2%E5%AD%A3%E5%A5%BD%E5%88%B8%E8%B6%85%E7%9C%81%E5%BF%83",
+      "title": "亿起奔赴鸿蒙星光",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%BF%E8%B5%B7%E5%A5%94%E8%B5%B4%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89",
       "summary": "",
-      "hot": 60409,
+      "hot": 1120422,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "35eacd89b0ba8fa2"
+      "id": "50c528672c2e507d"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 5,
+      "title": "马思纯结婚张晚意只出200份子钱",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%80%9D%E7%BA%AF%E7%BB%93%E5%A9%9A%E5%BC%A0%E6%99%9A%E6%84%8F%E5%8F%AA%E5%87%BA200%E4%BB%BD%E5%AD%90%E9%92%B1%23",
+      "summary": "",
+      "hot": 1103002,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "5a9b147dc2c693fa"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 6,
+      "title": "宁德福鼎隧道火情已扑灭",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%B7%B2%E6%89%91%E7%81%AD%23",
+      "summary": "",
+      "hot": 501906,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "857c7417fb0cf4ac"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 7,
+      "title": "父母去儿子家像客人",
+      "url": "https://s.weibo.com/weibo?q=%E7%88%B6%E6%AF%8D%E5%8E%BB%E5%84%BF%E5%AD%90%E5%AE%B6%E5%83%8F%E5%AE%A2%E4%BA%BA",
+      "summary": "",
+      "hot": 472940,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "e8ae367e66513404"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 8,
+      "title": "Rita主持白银之城前瞻",
+      "url": "https://s.weibo.com/weibo?q=Rita%E4%B8%BB%E6%8C%81%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%89%8D%E7%9E%BB",
+      "summary": "",
+      "hot": 425800,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "b6ff5978599073b6"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 9,
+      "title": "体坛",
+      "url": "https://s.weibo.com/weibo?q=%E4%BD%93%E5%9D%9B",
+      "summary": "",
+      "hot": 418756,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "8c419e85f48c68fa"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 10,
+      "title": "遭围殴身亡华人厨师生前照片披露",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%81%AD%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%94%9F%E5%89%8D%E7%85%A7%E7%89%87%E6%8A%AB%E9%9C%B2%23",
+      "summary": "",
+      "hot": 341454,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "6921a12a694b0da0"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 11,
+      "title": "3岁男童因甲流去世确诊前去过美国",
+      "url": "https://s.weibo.com/weibo?q=%233%E5%B2%81%E7%94%B7%E7%AB%A5%E5%9B%A0%E7%94%B2%E6%B5%81%E5%8E%BB%E4%B8%96%E7%A1%AE%E8%AF%8A%E5%89%8D%E5%8E%BB%E8%BF%87%E7%BE%8E%E5%9B%BD%23",
+      "summary": "",
+      "hot": 306221,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "a306516a6fa73f54"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 12,
+      "title": "尖叫之夜出发图",
+      "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%87%BA%E5%8F%91%E5%9B%BE",
+      "summary": "",
+      "hot": 300064,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "6ec9020c0b111052"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 13,
+      "title": "霍启山娜然婚礼邀请函",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E9%82%80%E8%AF%B7%E5%87%BD%23",
+      "summary": "",
+      "hot": 298012,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "97e201f8065ef1bd"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 14,
+      "title": "刘冲就VOGUE编辑挂人事件道歉",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%86%B2%E5%B0%B1VOGUE%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89%23",
+      "summary": "",
+      "hot": 287475,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "567e926522423834"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 15,
+      "title": "VOGUE编辑 傲慢",
+      "url": "https://s.weibo.com/weibo?q=VOGUE%E7%BC%96%E8%BE%91%20%E5%82%B2%E6%85%A2",
+      "summary": "",
+      "hot": 274429,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "8b135164b78d7445"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 16,
+      "title": "千万遗产每月1.5万生活费",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%83%E4%B8%87%E9%81%97%E4%BA%A7%E6%AF%8F%E6%9C%881.5%E4%B8%87%E7%94%9F%E6%B4%BB%E8%B4%B9",
+      "summary": "",
+      "hot": 263398,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "10af5c42d66d043e"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 17,
+      "title": "麦琳杭州独居瘦身高精力",
+      "url": "https://s.weibo.com/weibo?q=%E9%BA%A6%E7%90%B3%E6%9D%AD%E5%B7%9E%E7%8B%AC%E5%B1%85%E7%98%A6%E8%BA%AB%E9%AB%98%E7%B2%BE%E5%8A%9B",
+      "summary": "",
+      "hot": 257453,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "9d92253c9ef382dc"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 18,
+      "title": "杨博文澄清数学43分",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E5%8D%9A%E6%96%87%E6%BE%84%E6%B8%85%E6%95%B0%E5%AD%A643%E5%88%86",
+      "summary": "",
+      "hot": 248406,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "b39f19f5761587c7"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 19,
+      "title": "于东来近期行为引网友不解",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E8%BF%91%E6%9C%9F%E8%A1%8C%E4%B8%BA%E5%BC%95%E7%BD%91%E5%8F%8B%E4%B8%8D%E8%A7%A3",
+      "summary": "",
+      "hot": 238633,
+      "channel": "热搜榜",
+      "date": "2026-12-05",
+      "id": "90b93b69a3e1c05e"
+    },
+    {
+      "source": "weibo",
+      "kind": "hot",
+      "rank": 20,
       "title": "唐嫣新剧一个月房贷还八万",
       "url": "https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87%23",
       "summary": "",
-      "hot": 60298,
+      "hot": 231197,
       "channel": "热搜榜",
       "date": "2026-12-05",
       "id": "5dbbf1bedae6ae1e"
@@ -707,1154 +1382,623 @@
     {
       "source": "weibo",
       "kind": "hot",
-      "rank": 6,
-      "title": "肖战喜欢孙燕姿整整21年",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%96%9C%E6%AC%A2%E5%AD%99%E7%87%95%E5%A7%BF%E6%95%B4%E6%95%B421%E5%B9%B4%23",
-      "summary": "",
-      "hot": 59600,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "053c1fe0ae8d5ba6"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 7,
-      "title": "张佳宁高龄产妇",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BD%B3%E5%AE%81%E9%AB%98%E9%BE%84%E4%BA%A7%E5%A6%87%23",
-      "summary": "",
-      "hot": 59363,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "f15edad371e4c830"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 8,
-      "title": "特斯拉FSD付费租赁体验",
-      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
-      "summary": "",
-      "hot": 57964,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "e8a44ed65c759a71"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 9,
-      "title": "suk回应直播",
-      "url": "https://s.weibo.com/weibo?q=%23suk%E5%9B%9E%E5%BA%94%E7%9B%B4%E6%92%AD%23",
-      "summary": "",
-      "hot": 57432,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "e41b9e042f9415c0"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 10,
-      "title": "特斯拉6.4万FSD开推",
-      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%896.4%E4%B8%87FSD%E5%BC%80%E6%8E%A8",
-      "summary": "",
-      "hot": 50702,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "64b678099ea42848"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 11,
-      "title": "非农 美联储",
-      "url": "https://s.weibo.com/weibo?q=%E9%9D%9E%E5%86%9C%20%E7%BE%8E%E8%81%94%E5%82%A8",
-      "summary": "",
-      "hot": 46264,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "c7318cb6b5723cd4"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 12,
-      "title": "中国乘客遭美联航强行要求换座",
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%B9%98%E5%AE%A2%E9%81%AD%E7%BE%8E%E8%81%94%E8%88%AA%E5%BC%BA%E8%A1%8C%E8%A6%81%E6%B1%82%E6%8D%A2%E5%BA%A7",
-      "summary": "",
-      "hot": 46245,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "d058cb623dc2a232"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 13,
-      "title": "曝后会友期制片人被领导骂了",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%88%B6%E7%89%87%E4%BA%BA%E8%A2%AB%E9%A2%86%E5%AF%BC%E9%AA%82%E4%BA%86%23",
-      "summary": "",
-      "hot": 46072,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "09ca800128acb760"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 14,
-      "title": "麦琳在杭州租了一个公寓",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BA%A6%E7%90%B3%E5%9C%A8%E6%9D%AD%E5%B7%9E%E7%A7%9F%E4%BA%86%E4%B8%80%E4%B8%AA%E5%85%AC%E5%AF%93%23",
-      "summary": "",
-      "hot": 45842,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "30ad5d2984e273db"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 15,
-      "title": "杨洋陈都灵以后咋剧宣",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%B4%8B%E9%99%88%E9%83%BD%E7%81%B5%E4%BB%A5%E5%90%8E%E5%92%8B%E5%89%A7%E5%AE%A3%23",
-      "summary": "",
-      "hot": 45717,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "037cbdf933b997fe"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 16,
-      "title": "骑手凌晨引诱家猫靠近后将其摔死",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AA%91%E6%89%8B%E5%87%8C%E6%99%A8%E5%BC%95%E8%AF%B1%E5%AE%B6%E7%8C%AB%E9%9D%A0%E8%BF%91%E5%90%8E%E5%B0%86%E5%85%B6%E6%91%94%E6%AD%BB%23",
-      "summary": "",
-      "hot": 45582,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "0769c94f194d7657"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 17,
-      "title": "李马克谈退出NCT原因",
-      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%A9%AC%E5%85%8B%E8%B0%88%E9%80%80%E5%87%BANCT%E5%8E%9F%E5%9B%A0",
-      "summary": "",
-      "hot": 45455,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "75bfb1c154e803e3"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 18,
-      "title": "陈赫创办的贤合庄已成老赖",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E8%B5%AB%E5%88%9B%E5%8A%9E%E7%9A%84%E8%B4%A4%E5%90%88%E5%BA%84%E5%B7%B2%E6%88%90%E8%80%81%E8%B5%96%23",
-      "summary": "",
-      "hot": 45257,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "626d51864a475cb7"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 19,
-      "title": "妻子转卖亡夫4盒止痛药获刑6个月",
-      "url": "https://s.weibo.com/weibo?q=%E5%A6%BB%E5%AD%90%E8%BD%AC%E5%8D%96%E4%BA%A1%E5%A4%AB4%E7%9B%92%E6%AD%A2%E7%97%9B%E8%8D%AF%E8%8E%B7%E5%88%916%E4%B8%AA%E6%9C%88",
-      "summary": "",
-      "hot": 45166,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "b4168376b073faef"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
-      "rank": 20,
-      "title": "短池游泳世锦赛",
-      "url": "https://s.weibo.com/weibo?q=%E7%9F%AD%E6%B1%A0%E6%B8%B8%E6%B3%B3%E4%B8%96%E9%94%A6%E8%B5%9B",
-      "summary": "",
-      "hot": 45163,
-      "channel": "热搜榜",
-      "date": "2026-12-05",
-      "id": "c90397f22daf3c75"
-    },
-    {
-      "source": "weibo",
-      "kind": "hot",
       "rank": 21,
-      "title": "黄仁勋听证会揭了国会山的老底",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E6%8F%AD%E4%BA%86%E5%9B%BD%E4%BC%9A%E5%B1%B1%E7%9A%84%E8%80%81%E5%BA%95%23",
+      "title": "特斯拉FSD中美差一个版本",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%B8%AD%E7%BE%8E%E5%B7%AE%E4%B8%80%E4%B8%AA%E7%89%88%E6%9C%AC",
       "summary": "",
-      "hot": 45098,
+      "hot": 231075,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "af6eb892b5ca4aa3"
+      "id": "98c0feba728f2792"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 22,
-      "title": "张萌文吉儿 不止吵了一次架",
-      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E6%96%87%E5%90%89%E5%84%BF%20%E4%B8%8D%E6%AD%A2%E5%90%B5%E4%BA%86%E4%B8%80%E6%AC%A1%E6%9E%B6",
+      "title": "蔡天凤案凶器曝光",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%87%B6%E5%99%A8%E6%9B%9D%E5%85%89%23",
       "summary": "",
-      "hot": 45053,
+      "hot": 230353,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "a2d06eda64f897f9"
+      "id": "271f4088f9ca757e"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 23,
-      "title": "第一批感统失调的孩子上不去中铺",
-      "url": "https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%89%B9%E6%84%9F%E7%BB%9F%E5%A4%B1%E8%B0%83%E7%9A%84%E5%AD%A9%E5%AD%90%E4%B8%8A%E4%B8%8D%E5%8E%BB%E4%B8%AD%E9%93%BA",
+      "title": "哥哥给妹妹70万买房嫂子不同意",
+      "url": "https://s.weibo.com/weibo?q=%E5%93%A5%E5%93%A5%E7%BB%99%E5%A6%B9%E5%A6%B970%E4%B8%87%E4%B9%B0%E6%88%BF%E5%AB%82%E5%AD%90%E4%B8%8D%E5%90%8C%E6%84%8F",
       "summary": "",
-      "hot": 45005,
+      "hot": 229646,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "7a787d50fde6fcd0"
+      "id": "ac0cffed23c87e93"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 24,
-      "title": "Lisa圣诞造型再引争议",
-      "url": "https://s.weibo.com/weibo?q=%23Lisa%E5%9C%A3%E8%AF%9E%E9%80%A0%E5%9E%8B%E5%86%8D%E5%BC%95%E4%BA%89%E8%AE%AE%23",
+      "title": "美国参议员称黄仁勋像条摇摆的鲶鱼",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E5%91%98%E7%A7%B0%E9%BB%84%E4%BB%81%E5%8B%8B%E5%83%8F%E6%9D%A1%E6%91%87%E6%91%86%E7%9A%84%E9%B2%B6%E9%B1%BC%23",
       "summary": "",
-      "hot": 44921,
+      "hot": 228448,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "7f7217dfd6e01342"
+      "id": "044b3b93b64b9448"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 25,
-      "title": "九点睡觉触及太多人的利益",
-      "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E7%82%B9%E7%9D%A1%E8%A7%89%E8%A7%A6%E5%8F%8A%E5%A4%AA%E5%A4%9A%E4%BA%BA%E7%9A%84%E5%88%A9%E7%9B%8A",
+      "title": "白鹿尖叫之夜舞台排练",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E8%88%9E%E5%8F%B0%E6%8E%92%E7%BB%83%23",
       "summary": "",
-      "hot": 44881,
+      "hot": 228214,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "7468b1120cb143d6"
+      "id": "d56995b2e132c189"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 26,
-      "title": "艾米评论区疑似翻车",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%89%BE%E7%B1%B3%E8%AF%84%E8%AE%BA%E5%8C%BA%E7%96%91%E4%BC%BC%E7%BF%BB%E8%BD%A6%23",
+      "title": "VOGUE挂人编辑疑似曾内涵刘雨昕糊",
+      "url": "https://s.weibo.com/weibo?q=%23VOGUE%E6%8C%82%E4%BA%BA%E7%BC%96%E8%BE%91%E7%96%91%E4%BC%BC%E6%9B%BE%E5%86%85%E6%B6%B5%E5%88%98%E9%9B%A8%E6%98%95%E7%B3%8A%23",
       "summary": "",
-      "hot": 44854,
+      "hot": 227317,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "df7a236f44536c1a"
+      "id": "bf8b2f34188c4199"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 27,
-      "title": "白小纯被suk制裁了",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%A2%ABsuk%E5%88%B6%E8%A3%81%E4%BA%86%23",
+      "title": "老一辈吃尽时代红利的松弛感",
+      "url": "https://s.weibo.com/weibo?q=%E8%80%81%E4%B8%80%E8%BE%88%E5%90%83%E5%B0%BD%E6%97%B6%E4%BB%A3%E7%BA%A2%E5%88%A9%E7%9A%84%E6%9D%BE%E5%BC%9B%E6%84%9F",
       "summary": "",
-      "hot": 44811,
+      "hot": 226325,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "b5a7dfa904acaef0"
+      "id": "e513f03e5000f987"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 28,
-      "title": "长期睡眠不足身体会发生什么变化",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E6%9C%9F%E7%9D%A1%E7%9C%A0%E4%B8%8D%E8%B6%B3%E8%BA%AB%E4%BD%93%E4%BC%9A%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88%E5%8F%98%E5%8C%96%23",
+      "title": "歼35A当着全场记者的镜头隐身消失",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AD%BC35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1%23",
       "summary": "",
-      "hot": 44766,
+      "hot": 226129,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "5e57c7024208edd8"
+      "id": "e0877e04643ff5e1"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 29,
-      "title": "云之羽丞磊还在给张凌赫当配角",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E4%B9%8B%E7%BE%BD%E4%B8%9E%E7%A3%8A%E8%BF%98%E5%9C%A8%E7%BB%99%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%BD%93%E9%85%8D%E8%A7%92%23",
+      "title": "斗罗大陆3龙王传说",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%96%97%E7%BD%97%E5%A4%A7%E9%99%863%E9%BE%99%E7%8E%8B%E4%BC%A0%E8%AF%B4%23",
       "summary": "",
-      "hot": 41797,
+      "hot": 225062,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "4f55315e0134405f"
+      "id": "383f617628dba343"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 30,
-      "title": "小林制药收到430件死亡相关通报",
-      "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%94%B6%E5%88%B0430%E4%BB%B6%E6%AD%BB%E4%BA%A1%E7%9B%B8%E5%85%B3%E9%80%9A%E6%8A%A5",
+      "title": "Lisa圣诞服装原来不是P图是真造型",
+      "url": "https://s.weibo.com/weibo?q=%23Lisa%E5%9C%A3%E8%AF%9E%E6%9C%8D%E8%A3%85%E5%8E%9F%E6%9D%A5%E4%B8%8D%E6%98%AFP%E5%9B%BE%E6%98%AF%E7%9C%9F%E9%80%A0%E5%9E%8B%23",
       "summary": "",
-      "hot": 41731,
+      "hot": 224896,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "3ee3a5483d4659a7"
+      "id": "a3ab3acf71761849"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 31,
-      "title": "混团世界杯四强出炉",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%9B%E5%BC%BA%E5%87%BA%E7%82%89%23",
+      "title": "沈海高速",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F",
       "summary": "",
-      "hot": 41536,
+      "hot": 224391,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "46abb07617070af8"
+      "id": "75500caf1cc18b0f"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 32,
-      "title": "美议员称中国自己也能造芯片",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E8%AE%AE%E5%91%98%E7%A7%B0%E4%B8%AD%E5%9B%BD%E8%87%AA%E5%B7%B1%E4%B9%9F%E8%83%BD%E9%80%A0%E8%8A%AF%E7%89%87%23",
+      "title": "多人强闯周杰伦演唱会目击者发声",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E4%BA%BA%E5%BC%BA%E9%97%AF%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9B%AE%E5%87%BB%E8%80%85%E5%8F%91%E5%A3%B0%23",
       "summary": "",
-      "hot": 41272,
+      "hot": 199690,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "a13ec7ebe0a98610"
+      "id": "b5ffb4870331b858"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 33,
-      "title": "黄仁勋听证会马斯克看不下去了",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E9%A9%AC%E6%96%AF%E5%85%8B%E7%9C%8B%E4%B8%8D%E4%B8%8B%E5%8E%BB%E4%BA%86%23",
+      "title": "JDG",
+      "url": "https://s.weibo.com/weibo?q=JDG",
       "summary": "",
-      "hot": 41011,
+      "hot": 199343,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "59bf44b596ac4bfe"
+      "id": "1d1b7207cc30466d"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 34,
-      "title": "suk说白小纯青稚让PEL吃上大蛋糕了",
-      "url": "https://s.weibo.com/weibo?q=%23suk%E8%AF%B4%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E8%AE%A9PEL%E5%90%83%E4%B8%8A%E5%A4%A7%E8%9B%8B%E7%B3%95%E4%BA%86%23",
+      "title": "和领导刮彩票中500万咋办",
+      "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E9%A2%86%E5%AF%BC%E5%88%AE%E5%BD%A9%E7%A5%A8%E4%B8%AD500%E4%B8%87%E5%92%8B%E5%8A%9E",
       "summary": "",
-      "hot": 40851,
+      "hot": 198977,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "62d85426f62ce7e0"
+      "id": "6d8277c75b94d9dd"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 35,
-      "title": "黄仁勋国会听证会风波",
-      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%90%AC%E8%AF%81%E4%BC%9A%E9%A3%8E%E6%B3%A2",
+      "title": "成毅喊吴京大哥哥",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%88%90%E6%AF%85%E5%96%8A%E5%90%B4%E4%BA%AC%E5%A4%A7%E5%93%A5%E5%93%A5%23",
       "summary": "",
-      "hot": 39721,
+      "hot": 198489,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "8caae7c328f4ffce"
+      "id": "caef28ef8bc3f6b6"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 36,
-      "title": "周末了但降温",
-      "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%9C%AB%E4%BA%86%E4%BD%86%E9%99%8D%E6%B8%A9",
+      "title": "后会友期正片删减",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%AD%A3%E7%89%87%E5%88%A0%E5%87%8F",
       "summary": "",
-      "hot": 37513,
+      "hot": 198321,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "117de6f8037461fb"
+      "id": "6200650df204093f"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 37,
-      "title": "白鹿鞋穿反了",
-      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E9%9E%8B%E7%A9%BF%E5%8F%8D%E4%BA%86",
+      "title": "麦琳七个月减重近40斤",
+      "url": "https://s.weibo.com/weibo?q=%E9%BA%A6%E7%90%B3%E4%B8%83%E4%B8%AA%E6%9C%88%E5%87%8F%E9%87%8D%E8%BF%9140%E6%96%A4",
       "summary": "",
-      "hot": 36041,
+      "hot": 197337,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "8bd2d34153e971d7"
+      "id": "be8daaf0221d9ee2"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 38,
-      "title": "青稚安慰suk",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%AE%89%E6%85%B0suk%23",
+      "title": "詹姆斯空砍28分",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E7%A9%BA%E7%A0%8D28%E5%88%86%23",
       "summary": "",
-      "hot": 34979,
+      "hot": 196157,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "ae58ac3b9b1a9418"
+      "id": "8d739a45782ce406"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 39,
-      "title": "suk直播",
-      "url": "https://s.weibo.com/weibo?q=suk%E7%9B%B4%E6%92%AD",
+      "title": "汪海林问8.1分翻拍4.8分",
+      "url": "https://s.weibo.com/weibo?q=%E6%B1%AA%E6%B5%B7%E6%9E%97%E9%97%AE8.1%E5%88%86%E7%BF%BB%E6%8B%8D4.8%E5%88%86",
       "summary": "",
-      "hot": 34149,
+      "hot": 181009,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "22e95963bb838f72"
+      "id": "bf53d10233b53d15"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 40,
-      "title": "原神瑞幸联动周边",
-      "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E7%A5%9E%E7%91%9E%E5%B9%B8%E8%81%94%E5%8A%A8%E5%91%A8%E8%BE%B9",
+      "title": "美国百万豪宅法拍发现一家三口白骨",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E7%99%BE%E4%B8%87%E8%B1%AA%E5%AE%85%E6%B3%95%E6%8B%8D%E5%8F%91%E7%8E%B0%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E7%99%BD%E9%AA%A8",
       "summary": "",
-      "hot": 34054,
+      "hot": 177879,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "d04ae7caf814c0ad"
+      "id": "6e0ee1e282a651bf"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 41,
-      "title": "无畏作息都规律了",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A0%E7%95%8F%E4%BD%9C%E6%81%AF%E9%83%BD%E8%A7%84%E5%BE%8B%E4%BA%86%23",
+      "title": "比特币跌破5万美元",
+      "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E7%89%B9%E5%B8%81%E8%B7%8C%E7%A0%B45%E4%B8%87%E7%BE%8E%E5%85%83",
       "summary": "",
-      "hot": 33323,
+      "hot": 176046,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "a561730d398131af"
+      "id": "f71ff8ac849953f0"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 42,
-      "title": "特斯拉FSD 老车主",
-      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%20%E8%80%81%E8%BD%A6%E4%B8%BB",
+      "title": "尖叫之夜 逐玉",
+      "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%20%E9%80%90%E7%8E%89",
       "summary": "",
-      "hot": 32649,
+      "hot": 172470,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "2bc4197b753d0c8d"
+      "id": "f78d838f54cb62d3"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 43,
-      "title": "KPL钟意遭极端短信辱骂威胁",
-      "url": "https://s.weibo.com/weibo?q=%23KPL%E9%92%9F%E6%84%8F%E9%81%AD%E6%9E%81%E7%AB%AF%E7%9F%AD%E4%BF%A1%E8%BE%B1%E9%AA%82%E5%A8%81%E8%83%81%23",
+      "title": "张真源我哪有不听话",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E7%9C%9F%E6%BA%90%E6%88%91%E5%93%AA%E6%9C%89%E4%B8%8D%E5%90%AC%E8%AF%9D%23",
       "summary": "",
-      "hot": 32121,
+      "hot": 169502,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "73c6551b2270e5e7"
+      "id": "24d23962e5db82fb"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 44,
-      "title": "强烈建议大家不要放弃自媒体",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%BA%E7%83%88%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E4%B8%8D%E8%A6%81%E6%94%BE%E5%BC%83%E8%87%AA%E5%AA%92%E4%BD%93%23",
+      "title": "马天宇听张萌爸语音得知张萌妈手术",
+      "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%90%AC%E5%BC%A0%E8%90%8C%E7%88%B8%E8%AF%AD%E9%9F%B3%E5%BE%97%E7%9F%A5%E5%BC%A0%E8%90%8C%E5%A6%88%E6%89%8B%E6%9C%AF",
       "summary": "",
-      "hot": 32121,
+      "hot": 168235,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "2f8ad28a894e6c8c"
+      "id": "ff414d06c68ffa45"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 45,
-      "title": "发明这样吃苹果的简直天才",
-      "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E6%A0%B7%E5%90%83%E8%8B%B9%E6%9E%9C%E7%9A%84%E7%AE%80%E7%9B%B4%E5%A4%A9%E6%89%8D",
+      "title": "马思纯戴浴帽吃火锅",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%80%9D%E7%BA%AF%E6%88%B4%E6%B5%B4%E5%B8%BD%E5%90%83%E7%81%AB%E9%94%85%23",
       "summary": "",
-      "hot": 32110,
+      "hot": 164568,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "8ea72f7de0750724"
+      "id": "a575a4beabece999"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 46,
-      "title": "suk有一种老年人突然被临终关怀了",
-      "url": "https://s.weibo.com/weibo?q=%23suk%E6%9C%89%E4%B8%80%E7%A7%8D%E8%80%81%E5%B9%B4%E4%BA%BA%E7%AA%81%E7%84%B6%E8%A2%AB%E4%B8%B4%E7%BB%88%E5%85%B3%E6%80%80%E4%BA%86%23",
+      "title": "4岁男孩被姐姐踢中腹部意外发现肿瘤",
+      "url": "https://s.weibo.com/weibo?q=%234%E5%B2%81%E7%94%B7%E5%AD%A9%E8%A2%AB%E5%A7%90%E5%A7%90%E8%B8%A2%E4%B8%AD%E8%85%B9%E9%83%A8%E6%84%8F%E5%A4%96%E5%8F%91%E7%8E%B0%E8%82%BF%E7%98%A4%23",
       "summary": "",
-      "hot": 32107,
+      "hot": 161499,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "6b98c667672957c1"
+      "id": "411b2d5870712e43"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 47,
-      "title": "伞兵谈suk被开",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5%E8%B0%88suk%E8%A2%AB%E5%BC%80%23",
+      "title": "撞B太肇事车主称当时开着智驾",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%92%9EB%E5%A4%AA%E8%82%87%E4%BA%8B%E8%BD%A6%E4%B8%BB%E7%A7%B0%E5%BD%93%E6%97%B6%E5%BC%80%E7%9D%80%E6%99%BA%E9%A9%BE%23",
       "summary": "",
-      "hot": 32099,
+      "hot": 146560,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "f9c85ed9787177d6"
+      "id": "c8ce242fd8f13898"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 48,
-      "title": "Dior都柏林秀场",
-      "url": "https://s.weibo.com/weibo?q=%23Dior%E9%83%BD%E6%9F%8F%E6%9E%97%E7%A7%80%E5%9C%BA%23",
+      "title": "张真源把白鹿气成啥了",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E7%9C%9F%E6%BA%90%E6%8A%8A%E7%99%BD%E9%B9%BF%E6%B0%94%E6%88%90%E5%95%A5%E4%BA%86%23",
       "summary": "",
-      "hot": 32097,
+      "hot": 146380,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "b36487e72e50e6fb"
+      "id": "53242160a384912a"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 49,
-      "title": "张佳宁营业照旁有婴儿车",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BD%B3%E5%AE%81%E8%90%A5%E4%B8%9A%E7%85%A7%E6%97%81%E6%9C%89%E5%A9%B4%E5%84%BF%E8%BD%A6%23",
+      "title": "陈奕恒拿到张萌马天宇的大结果了",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E5%A5%95%E6%81%92%E6%8B%BF%E5%88%B0%E5%BC%A0%E8%90%8C%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%9A%84%E5%A4%A7%E7%BB%93%E6%9E%9C%E4%BA%86%23",
       "summary": "",
-      "hot": 32087,
+      "hot": 146322,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "1d4a8cc20151a841"
+      "id": "0e3fae4b1893ac17"
     },
     {
       "source": "weibo",
       "kind": "hot",
       "rank": 50,
-      "title": "鬼鬼意外自己拍戏0邀约",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AC%BC%E9%AC%BC%E6%84%8F%E5%A4%96%E8%87%AA%E5%B7%B1%E6%8B%8D%E6%88%8F0%E9%82%80%E7%BA%A6%23",
+      "title": "黄仁勋没说话却好像是说了所有",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E6%B2%A1%E8%AF%B4%E8%AF%9D%E5%8D%B4%E5%A5%BD%E5%83%8F%E6%98%AF%E8%AF%B4%E4%BA%86%E6%89%80%E6%9C%89%23",
       "summary": "",
-      "hot": 32085,
+      "hot": 146100,
       "channel": "热搜榜",
       "date": "2026-12-05",
-      "id": "fe2b40b4389c9547"
-    },
-    {
-      "title": "拾光纪·誓言铮铮! 重温这神圣一刻",
-      "url": "http://politics.people.com.cn/n1/2026/1204/c461001-40845900.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "时政",
-      "source": "xuexi",
-      "id": "629dac04c995ffd6"
-    },
-    {
-      "title": "王沪宁出席纪念杨汝岱同志诞辰100周年座谈会",
-      "url": "http://politics.people.com.cn/n1/2026/1204/c1024-40845983.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "时政",
-      "source": "xuexi",
-      "id": "7a2802b04ad63508"
-    },
-    {
-      "title": "增强党在新兴领域号召力凝聚力影响力",
-      "url": "http://opinion.people.com.cn/n1/2026/1204/c461530-40845369.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "评论",
-      "source": "xuexi",
-      "id": "97361e7e802f0bce"
-    },
-    {
-      "title": "规划时间 追赶时间",
-      "url": "http://opinion.people.com.cn/n1/2026/1204/c461529-40845350.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "评论",
-      "source": "xuexi",
-      "id": "12bf46fd3f67eb6f"
-    },
-    {
-      "title": "食品可代工,责任别\"甩锅\"",
-      "url": "http://opinion.people.com.cn/n1/2026/1204/c436867-40845548.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "评论",
-      "source": "xuexi",
-      "id": "ec2b06fafa9d03a1"
-    },
-    {
-      "title": "坚持在实践中锤炼党性",
-      "url": "http://theory.people.com.cn/n1/2026/1204/c40531-40845566.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "理论",
-      "source": "xuexi",
-      "id": "52cb1bbad4505140"
-    },
-    {
-      "title": "建设上下贯通、执行有力的严密组织体系",
-      "url": "http://dangjian.people.com.cn/n1/2026/1204/c117092-40845622.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "党建",
-      "source": "xuexi",
-      "id": "22982deafda13606"
-    },
-    {
-      "title": "2026中国正能量网络精品征集展播活动启动",
-      "url": "http://politics.people.com.cn/n1/2026/1204/c461001-40845846.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "时政",
-      "source": "xuexi",
-      "id": "abbb788638a29ef4"
-    },
-    {
-      "title": "北京市级机关搬迁城市副中心全部完成",
-      "url": "http://politics.people.com.cn/n1/2026/1204/c461001-40845945.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "时政",
-      "source": "xuexi",
-      "id": "20353d98fe82d7a6"
-    },
-    {
-      "title": "跑好“接力赛” 新官理旧账",
-      "url": "http://politics.people.com.cn/n1/2026/1204/c461001-40845377.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "时政",
-      "source": "xuexi",
-      "id": "0ae7e2689f53fc0e"
-    },
-    {
-      "title": "政贵有恒 久久为功",
-      "url": "http://politics.people.com.cn/n1/2026/1204/c461001-40845378.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "时政",
-      "source": "xuexi",
-      "id": "005017c8d1cc6cfb"
-    },
-    {
-      "title": "多方共建权威信源新生态",
-      "url": "https://finance.people.com.cn/n1/2026/1204/c1004-40845835.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "1ccf326621dcc052"
-    },
-    {
-      "title": "物鉴初心|\"人民的苹果\"映照为民初心",
-      "url": "http://cpc.people.com.cn/n1/2026/1204/c164113-40845822.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "c2355f2cecc20c45"
-    },
-    {
-      "title": "《发展权的中国实践与全球愿景》智库报告",
-      "url": "http://world.people.com.cn/n1/2026/1204/c1002-40845825.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "国际",
-      "source": "people",
-      "id": "e405ce03f42dc289"
-    },
-    {
-      "title": "点点\"微光\"汇古城新风",
-      "url": "http://sn.people.com.cn/n2/2026/1204/c186331-41769625.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "0df436d5ed43de75"
-    },
-    {
-      "title": "人民会客厅|\"三北\"工程攻坚战,如何啃下\"硬骨头\"?",
-      "url": "http://finance.people.com.cn/n1/2026/1204/c1004-40845787.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "f63250914d1bbf99"
-    },
-    {
-      "title": "说法深一度|谁来为\"爆雷\"买单?",
-      "url": "http://society.people.com.cn/n1/2026/1204/c1008-40845828.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "社会",
-      "source": "people",
-      "id": "7f1947691489ee9a"
-    },
-    {
-      "title": "财米油盐|\"雪假\"上新,怎么让全家\"放\"踏实?",
-      "url": "https://finance.people.com.cn/n1/2026/1204/c1004-40845790.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "9b8cf87806758141"
-    },
-    {
-      "title": "经合组织上调2026年全球经济增速预期至3.2%",
-      "url": "http://finance.people.com.cn/n1/2026/1204/c1004-40845988.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "00ce3a8b66f51fe0"
-    },
-    {
-      "title": "日军侵华再添新证",
-      "url": "http://military.people.com.cn/n1/2026/1204/c1011-40845950.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "军事",
-      "source": "people",
-      "id": "3b019fde090a84ad"
-    },
-    {
-      "title": "违规收集个人信息等 多款App被通报",
-      "url": "http://finance.people.com.cn/n1/2026/1204/c1004-40845867.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "d05fc1394efb185e"
-    },
-    {
-      "title": "中国第21批援乍得医疗队队员获颁乍得国家勋章",
-      "url": "http://world.people.com.cn/n1/2026/1204/c1002-40845791.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "国际",
-      "source": "people",
-      "id": "e5c9fb21dc26749f"
-    },
-    {
-      "title": "AI破解风险导致加密资产价格暴跌",
-      "url": "http://finance.people.com.cn/n1/2026/1204/c1004-40845792.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "3e2afb2823349310"
-    },
-    {
-      "title": "国际乒联混团世界杯:中国队收获八连胜",
-      "url": "http://ent.people.com.cn/n1/2026/1204/c1012-40845402.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "dfb1040aa66a4838"
-    },
-    {
-      "title": "第八届浙江国际智慧交通产业博览会杭州开幕",
-      "url": "http://pic.people.com.cn/n1/2026/1204/c1016-40845735.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "图片",
-      "source": "people",
-      "id": "192e170eed82299b"
-    },
-    {
-      "title": "海南离岛免税购物金额累计突破3000亿元",
-      "url": "http://pic.people.com.cn/n1/2026/1204/c1016-40845666.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "图片",
-      "source": "people",
-      "id": "79ba64f4886133d2"
-    },
-    {
-      "title": "广西柳州西站道岔完成更换升级",
-      "url": "http://gx.people.com.cn/n2/2026/1204/c179464-41769276.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "e97913c26c08b7f9"
-    },
-    {
-      "title": "瞰山城·焕新颜｜亲水空间入画来",
-      "url": "http://cq.people.com.cn/n2/2026/1204/c365401-41769238.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "b6d6eac178742158"
-    },
-    {
-      "title": "贵州施秉：校园运动 活力四射",
-      "url": "http://pic.people.com.cn/n1/2026/1204/c1016-40845749.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "图片",
-      "source": "people",
-      "id": "978f90972eb2654c"
-    },
-    {
-      "title": "从群众身边故事看——神州大地扬清风",
-      "url": "http://fanfu.people.com.cn/n1/2026/1204/c64371-40845505.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "f6fb2cc5817d87e8"
-    },
-    {
-      "title": "李宁任浙江省嘉兴市代市长",
-      "url": "http://renshi.people.com.cn/n1/2026/1204/c139617-40845592.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "785c1eb0b95598f3"
-    },
-    {
-      "title": "波兰总理图斯克将访华",
-      "url": "http://world.people.com.cn/n1/2026/1204/c1002-40845898.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "国际",
-      "source": "people",
-      "id": "9d2fbeaf8d24e97b"
-    },
-    {
-      "title": "外交部介绍此访安排",
-      "url": "http://world.people.com.cn/n1/2026/1204/c1002-40845970.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "国际",
-      "source": "people",
-      "id": "b2e642eea8d95893"
-    },
-    {
-      "title": "2026年第四批“中国好人榜”揭晓",
-      "url": "http://cpc.people.com.cn/n1/2026/1204/c164113-40845801.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "23f165a0100dce6a"
-    },
-    {
-      "title": "最高法发布第二批涉物业纠纷典型案例",
-      "url": "http://society.people.com.cn/n1/2026/1204/c1008-40845865.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "社会",
-      "source": "people",
-      "id": "c88bbf7703ad08cf"
-    },
-    {
-      "title": "外交部谈对联合国秘书长选举的期待",
-      "url": "http://world.people.com.cn/n1/2026/1204/c1002-40845895.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "国际",
-      "source": "people",
-      "id": "11de87a8f98bd038"
-    },
-    {
-      "title": "两部门出台新规 向涉企乱收费说“不”",
-      "url": "http://society.people.com.cn/n1/2026/1204/c1008-40845819.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "社会",
-      "source": "people",
-      "id": "c399b183650aa634"
-    },
-    {
-      "title": "我国新增16个国家先进制造业集群",
-      "url": "http://finance.people.com.cn/n1/2026/1204/c1004-40845914.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "1b48d9b4eb90f838"
-    },
-    {
-      "title": "事关内幕交易、",
-      "url": "http://finance.people.com.cn/n1/2026/1204/c1004-40845986.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "344342824cbf8b75"
-    },
-    {
-      "title": "“老鼠仓”，证监会公开征求意见",
-      "url": "http://finance.people.com.cn/n1/2026/1204/c1004-40845987.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "b6b83c6a7782c221"
-    },
-    {
-      "title": "数读中国丨一张用电表 读出产业升级新空间",
-      "url": "http://finance.people.com.cn/n1/2026/1204/c1004-40845674.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "财经",
-      "source": "people",
-      "id": "f516becd8eb124f1"
-    },
-    {
-      "title": "中国军队陆海空多型装备集中亮相第十六届中国航展",
-      "url": "http://military.people.com.cn/n1/2026/1204/c1011-40845896.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "军事",
-      "source": "people",
-      "id": "c9ded0ca88ab9385"
-    },
-    {
-      "title": "“双城共舞” 成渝双核从各展所长到彼此成就",
-      "url": "http://sc.people.com.cn/n2/2026/1204/c345167-41769499.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "ebf8f0279f75327f"
-    },
-    {
-      "title": "广东：2027年底至2028年初基本实现长护险全人群全覆盖",
-      "url": "http://gd.people.com.cn/n2/2026/1204/c123932-41769682.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "2f60a0b085ba4877"
-    },
-    {
-      "title": "和你一起守护黄河大桥",
-      "url": "http://society.people.com.cn/n1/2026/1204/c1008-40845358.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "社会",
-      "source": "people",
-      "id": "8935990726d10ff0"
-    },
-    {
-      "title": "70米高空的浪漫与坚守",
-      "url": "http://society.people.com.cn/n1/2026/1204/c1008-40845359.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "社会",
-      "source": "people",
-      "id": "592b1fa14063892a"
-    },
-    {
-      "title": "河南郑州：一条城市内河的“重生”",
-      "url": "http://henan.people.com.cn/n2/2026/1204/c351638-41769718.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "665ea3358091b041"
-    },
-    {
-      "title": "安徽向上丨中新苏滁高新区：“快”节奏里长出“强”磁场",
-      "url": "http://ah.people.com.cn/n2/2026/1204/c227131-41769338.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "3f9ecf140c394709"
-    },
-    {
-      "title": "从“实验室”到“应用场” 湖北照亮科创成果落地路",
-      "url": "http://hb.people.com.cn/n2/2026/1204/c192237-41769747.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "a634d0bc6f4f149e"
-    },
-    {
-      "title": "亿缕阳光·乡见｜山河入画",
-      "url": "http://v.people.cn/n1/2026/1204/c444662-40845872.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "6a4b46b8c55fb1b8"
-    },
-    {
-      "title": "冰雪“南展”，南方玩出新花样",
-      "url": "http://v.people.cn/n1/2026/1204/c431305-40845716.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "channel": "要闻",
-      "source": "people",
-      "id": "983ff82e29198dbd"
+      "id": "a30e5d3caf01cf0d"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
-      "summary": "The World Economic Forum has offered the role of chairwoman to the outgoing European Central Bank President Christine Lagarde as the Swiss think tank known for its annual Davos meeting looks to put the controversies surr",
+      "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+      "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.",
       "date": "2026-12-04",
-      "id": "c9e6c65b45b1599d"
+      "id": "8d8f9cc15e74639f"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "Nvidia's Delayed 10-Q Adds to Anxiety",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-slow-10-q-adds-to-anxiety-video",
-      "summary": "Nvidia shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker. Semafor",
-      "date": "2026-12-04",
-      "id": "8ba346431c87bd52"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "Slow Wage Growth Driving Affordability Crisis, Economic Anxiety, Says Heather Boushey",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/slow-wage-growth-driving-affordability-crisis-boushey-video",
-      "summary": "Heather Boushey, Professor of Practice at the Kleinman Center for Energy Policy at the University of Pennsylvania and former member of the White House Council of Economic Advisers during the Biden Administration, said th",
-      "date": "2026-12-04",
-      "id": "26fd880c2ea121b3"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "The Liquidity Crunch Comes for the AI Trade",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade",
-      "summary": "A bad sign in the credit market.",
-      "date": "2026-12-04",
-      "id": "34ef799640633122"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
-      "summary": "Bunge Global SA is winding down its sugar-trading business, as the US agribusiness giant moves away from a commodity that has weighed on earnings amid weak prices and sluggish demand.",
-      "date": "2026-12-04",
-      "id": "9c97950d41f358fc"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
+      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-      "summary": "Bitcoin fell below a key $50,000 support threshold, deepening a selloff that has wiped out most of the gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
+      "summary": "Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
       "date": "2026-12-04",
       "id": "2d9059b138d69473"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "Copper Retreats as AI Jitters, Weak US Jobs Data Hit Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
-      "summary": "Copper fell for the first time in four days as a selloff in technology stocks and unexpectedly weak US employment data weighed on investor sentiment, overshadowing signs of tight physical supplies in China.",
+      "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video",
+      "summary": "Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's pu",
       "date": "2026-12-04",
-      "id": "daeba7e03a2aee21"
+      "id": "4138ff68d90781f0"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
-      "summary": "Short covering and mechanical position shuffling have contributed to the stock market’s quick rebound. Now investors are wondering if the rally has anything more fundamental going for it.",
+      "title": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
+      "summary": "Hungary had its sovereign debt outlook raised to stable from negative at Fitch Ratings as Prime Minister Peter Magyar’s plan to cut the budget deficit and eventually adopt the euro brightened prospects for the eastern Eu",
       "date": "2026-12-04",
-      "id": "3a7d92351cf85470"
+      "id": "553d84cddc703897"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "Lamborghini CEO: Why We’re Staying in Italy",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video",
-      "summary": "Lamborghini CEO Stephan Winkelmann joins Bloomberg Open Interest to reveal why the Italian supercar maker refuses to shift production to America, how Trump-era tariffs and currency swings threaten profit margins, and why",
-      "date": "2026-12-04",
-      "id": "b8aa359bc7c9be35"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video",
-      "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day ",
-      "date": "2026-12-04",
-      "id": "79ea55c8b89e284e"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
-      "summary": "The FTSE 100 hit a record high, surpassing the 11,000-point milestone, with the UK’s defensive market emerging as a safe haven bet at a time when global markets are unsettled by swings in artificial intelligence stocks.",
-      "date": "2026-12-04",
-      "id": "86bd3c7372ede4a9"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "Icahn Bondholders Tap Advisers to Huddle Amid Debt Collapse",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse",
-      "summary": "Holders of some Icahn Enterprises LP bonds have banded together with Davis Polk & Wardwell to assess their options as the firm’s debt slides deeper into distress, according to people familiar with the matter.",
-      "date": "2026-12-04",
-      "id": "9ea5c7146fee0cb3"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "US Stocks Fall on Tech-Driven Slide as Nvidia Shares Tumble",
+      "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-      "summary": "US stocks fell on Friday as tech megacaps slid on deepening concerns about the artificial intelligence trade.",
+      "summary": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes.",
       "date": "2026-12-04",
       "id": "54b71ae30277367b"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
-      "summary": "Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker.",
+      "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video",
+      "summary": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: PensionBee CEO Romi Savova and Mastercard Economics Institute Chief Economist Michelle Meyer. (Sour",
       "date": "2026-12-04",
-      "id": "75dfccba5b8a5fb0"
+      "id": "a57ac0ad155b7e41"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud",
-      "summary": "The Kazakhstan-based brokerage Freedom Holding Corp. and its billionaire founder ran an “extensive and ongoing” fraud over the company’s business and hid $4 billion in liabilities from investors, the Securities and Excha",
+      "title": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
+      "url": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
+      "summary": "El auge de los pequeños inversionistas en Asia y EE.UU., junto con los mercados de criptomonedas que operan las 24 horas, impulsa a las bolsas estadounidenses a ampliar sus horarios de negociación a 23 horas diarias. Sin",
       "date": "2026-12-04",
-      "id": "0b64517ff107ea8a"
+      "id": "efc1759f2956f70a"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers",
-      "summary": "The recovery in oil flows from the Middle East, which had returned to pre-war levels and helped cool crude prices, lost momentum last month amid a wave of Iranian attacks on tankers in the Strait of Hormuz.",
+      "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+      "summary": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as collateral",
       "date": "2026-12-04",
-      "id": "75347bb86eb3b384"
+      "id": "9eb64cf292dca8a1"
     },
     {
       "source": "bloomberg",
       "channel": "市场",
-      "title": "Hassett ‘Intrigued’ by Idea Rate Cuts Could Lower Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation",
-      "summary": "White House National Economic Council Director Kevin Hassett called attention to an unorthodox argument that lower short-term interest rates could dampen inflation, and provide a basis for reducing the budget deficit.",
+      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+      "summary": "A US federal judge has dismissed the Department of Justice’s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration’s strategy of capturing and s",
       "date": "2026-12-04",
-      "id": "e1ede65ec1e699fb"
+      "id": "67bb0452b703f303"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
+      "summary": "Hedge funds piled into bullish bets on Brent oil at the fastest pace since August as violence escalated in the Middle East, forcing the spotlight away from oversupply concerns.",
+      "date": "2026-12-04",
+      "id": "15d4c499aee5f047"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "Samsung Nears $15 Billion Acquisition of Modexus Solutions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+      "summary": "Samsung Electronics Co. is in advanced talks to acquire cooling-systems maker Modexus Solutions Inc. for approximately $15 billion, according to people familiar with the matter, in what would be the biggest overseas take",
+      "date": "2026-12-04",
+      "id": "f56a133a9937ab38"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "You Want to Be a Buyer in This Market, Tengler Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
+      "summary": "Nancy Tengler, CEO and CIO of Laffer Tengler Investments, says you want to be a stock buyer for now if you're looking out three to six months. She says the firm is getting ready to put cash to work after they \"clear out ",
+      "date": "2026-12-04",
+      "id": "147aebff6e983b4c"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "Peru Boosts Cash Aid as El Niño and Fuel Shock Squeeze Families",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/peru-boosts-cash-aid-as-el-nino-and-fuel-shock-squeeze-families",
+      "summary": "President Keiko Fujimori is ramping up cash handouts to Peruvian families hit by El Niño and soaring energy costs.",
+      "date": "2026-12-04",
+      "id": "b9d2cfea772a65f2"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "市场",
+      "title": "US to Allow Chinese Critical Minerals Despite Trump Ban",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/us-to-allow-chinese-critical-minerals-despite-trump-ban-video",
+      "summary": "The Pentagon is telling defense contractors it will offer waivers to a ban on the use of Chinese critical minerals even after tighter White House restrictions take effect Jan. 1, highlighting the challenge the US militar",
+      "date": "2026-12-04",
+      "id": "ddd3d4f89a794d96"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Nvidia Chief Offers New Details of Affair in Closed Hearing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+      "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged in closed-door congressional testimony that he had an active security clearance when he was engaged in an affair with a woman suspected of links to Chinese i",
+      "date": "2026-12-04",
+      "id": "95792caf14e27cbd"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-close-12-4-2026-video",
+      "summary": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Laffer Tengler Investments CEO & CIO Nancy Tengler, BNP P",
+      "date": "2026-12-04",
+      "id": "3eac1b07889278db"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Nvidia’s Huang to Brief House Intelligence Committee Next Week",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+      "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has agreed to testify before the House Intelligence Committee, the panel’s chairman said, as US lawmakers intensify their pressure on the chipmaker over revelations that ",
+      "date": "2026-12-04",
+      "id": "0681888a5879233a"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
+      "summary": "Nvidia Corp. revealed that both Chief Executive Officer Jensen Huang and former sales chief Jay Puri are subjects of an independent investigation that began last month after Huang confessed to having an affair with a sus",
+      "date": "2026-12-04",
+      "id": "f79b21315575c858"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Expecting Legislation Fighting Chip Smuggling: Kilcrease",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/expecting-legislation-fighting-chip-smuggling-kilcrease-video",
+      "summary": "Emily Kilcrease, Senior Fellow and Director of the Energy, Economics, and Security Program at the Center for a New American Security, says it is no surprise that China is trying to access sensitive U.S. government system",
+      "date": "2026-12-04",
+      "id": "583c00b608eb6175"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
+      "url": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next",
+      "summary": "Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg’s biggest tech and entertainment stories of the year in an interactive Live Q&A on Tuesday, Dec. 8 at 3 p.m. EST",
+      "date": "2026-12-04",
+      "id": "2bc96296293c6ee4"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-wall-street-video",
+      "summary": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer mo",
+      "date": "2026-12-04",
+      "id": "8388d15850b6a35a"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Emerging Assets End Week on Sour Note as Traders Brace for Fed",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+      "summary": "Emerging-market currencies fell Friday as a weaker-than-expected US jobs report did little to dent expectations for another Federal Reserve interest-rate hike next week. Stocks slumped as renewed concerns over the artifi",
+      "date": "2026-12-04",
+      "id": "935a108aca717e67"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Netskope CEO on AI’s Impact on the Cybersecurity Sector",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video",
+      "summary": "Netskope CEO Sanjay Beri said AI security is becoming a meaningful source of demand, noting that such products appeared in 20% of the company’s 100 largest deals last quarter. He expects that share to grow as organizatio",
+      "date": "2026-12-04",
+      "id": "faa6ea0b40bc07e6"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "AI Sex Dolls and the Future of Human Intimacy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-sex-dolls-and-the-future-of-human-intimacy-video",
+      "summary": "Description: AI-powered sex dolls are a growing, multi-billion dollar business. But what does it mean to love something built from algorithms and silicone? And what is the cost of choosing frictionless machines over part",
+      "date": "2026-12-04",
+      "id": "ce26e5419adf7a25"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
+      "summary": "Wall Street’s technology trade came under renewed pressure Friday, capping a week in which investors confronted fresh doubts about the economics of artificial intelligence and new fears over the security of the digital e",
+      "date": "2026-12-04",
+      "id": "f719206b9462b455"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Gary Vaynerchuck on His Latest Investment",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/gary-vaynerchuck-on-his-latest-investment-video",
+      "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg’s Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy. (Source: Bloomberg)",
+      "date": "2026-12-04",
+      "id": "2ba153b86ff75dc6"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Power On: Meta’s Design Chief on the New Muse Charm",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm",
+      "summary": "On this episode of the Power On podcast, Meta Chief Design Officer Alan Dye joins Mark Gurman to discuss the Muse Charm designed around a very personalized AI agent. (Source: Bloomberg)",
+      "date": "2026-12-04",
+      "id": "1c00a9e5f197fe70"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "EBay Removes $100 Million GameStop Auction Over Policy Violation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/ebay-to-remove-100-million-gamestop-auction-citing-violation",
+      "summary": "EBay Inc. said it will remove an auction of vintage video-game memorabilia posted Wednesday by GameStop Corp., citing an unspecified “policy violation,” ending the process after it had quickly attracted bids as high as $",
+      "date": "2026-12-04",
+      "id": "ec3e9984dc31572f"
+    },
+    {
+      "source": "bloomberg",
+      "channel": "科技",
+      "title": "Crypto Space Is 'Melting' Due to AI Fears, McGlone Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-fears-shake-crypto-oil-extends-declines-video",
+      "summary": "Bitcoin extended its sharp decline as fears over the threat posed by advances in artificial intelligence and quantum computing to digital asset security intensified a broader cryptocurrency rout. The weakness in digital ",
+      "date": "2026-12-04",
+      "id": "7824493ac519e3eb"
     },
     {
       "source": "bloomberg",
@@ -1876,168 +2020,6 @@
     },
     {
       "source": "bloomberg",
-      "channel": "科技",
-      "title": "Jeffrey Cleveland: Jobs Report Like This 'Takes Pressure Out of the Fed'",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/cleveland-jobs-report-takes-pressure-out-of-the-fed-video",
-      "summary": "US employers unexpectedly shed jobs in November and prior months were marked down, continuing a stretch of uneven hiring this year despite a strong economic expansion. Nonfarm payrolls fell by 6,000 last month, according",
-      "date": "2026-12-04",
-      "id": "c8d5e25aed58a0dc"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
-      "summary": "OpenAI is pushing staff to prioritize efforts that grow revenue in the near-term rather than on increasing its user base, according to a memo to employees on Thursday, which outlines a plan to bolster its financials ahea",
-      "date": "2026-12-04",
-      "id": "b6548f4dd9511698"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Xerox Spinoff Conduent Faces Board Seat Bid by Deason Trust",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/conduent-faces-bid-for-board-control-by-darwin-deason-s-trust",
-      "summary": "The DD Revocable Trust, which holds about 7.65% of Conduent Inc.’s shares, has nominated five candidates for the business services company’s board, according to people familiar with the matter.",
-      "date": "2026-12-04",
-      "id": "11b6ff94e0089555"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "US Jobs Shock, AI Trade Rattles Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video",
-      "summary": "Get a jump start on the US trading day with Dani Burger on \"Bloomberg Open Interest.\" A stunning jobs miss. The US economy loses 6,000 jobs, raising fresh questions about the Fed’s next move. White House National Economi",
-      "date": "2026-12-04",
-      "id": "71345376c121b244"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/wall-street-is-preparing-for-a-stock-market-that-never-sleeps",
-      "summary": "Growing ranks of Asian, American day traders and always-open crypto markets inspire US exchanges to open for 23 hours a day. Critics warn of volatility amid thin liquidity. Yiqin Shen reports. (Source: Bloomberg)",
-      "date": "2026-12-04",
-      "id": "0ace54d7f61bb4f4"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Nvidia Shares Slide as Huang Faces Mounting Scrutiny",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video",
-      "summary": "Bloomberg's Ed Ludlow examines the mounting pressure on Nvidia shares following reports of a delayed regulatory filing and news of slowing momentum at OpenAI that have hit the wider tech trade. Plus, the fallout for Nvid",
-      "date": "2026-12-04",
-      "id": "1e243b5e9c810184"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Nvidia's Export Controls Face Scrutiny After Huang Testimony",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-s-export-controls-face-scrutiny-after-testimony-video",
-      "summary": "It's \"highly improbable\" that Jensen Huang wouldn't have understood the national security risks associated with a relationship with Megaspeed CEO Alice Huang, says trade policy expert Sarah Stewart. Stewart, the CEO of S",
-      "date": "2026-12-04",
-      "id": "82aed656c09a70c1"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Covenant Raises $500 Million to Scale Missile Production",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/covenant-raises-500-million-to-scale-missile-production-video",
-      "summary": "Defense technology startup Covenant has raised $500 million in new funding, bringing its valuation to $4 billion. President and Chief Growth Officer Abby Denburg discusses plans to ramp up production of its Anthem precis",
-      "date": "2026-12-04",
-      "id": "cc6d503ff273be6d"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Nvidia Scrutiny and AI Spending Fears Rattle Tech Stocks",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-scrutiny-and-ai-spending-fears-rattle-tech-stocks-video",
-      "summary": "Empower Chief Investment Strategist Marta Norton discusses mounting pressure on the AI trade as Nvidia faces corporate governance and export concerns. Plus, why uncertainty over AI monetization, rising debt issuance and ",
-      "date": "2026-12-04",
-      "id": "6afa007aa570273a"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Power On: CTO Andrew Bosworth on Meta’s Muse AI-Driven Platform",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-cto-andrew-bosworth-on-meta-s-muse-ai-driven-platform",
-      "summary": "On this episode of the Power On podcast, Meta Chief Technology Officer Andrew Bosworth joins Mark Gurman to discuss the future of the Meta hardware ecosystem centered around Muse AI. (Source: Bloomberg)",
-      "date": "2026-12-04",
-      "id": "861dc748a3403014"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Emerging Currencies Trim Losses on Weak Payrolls; Stocks Sink",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
-      "summary": "Emerging-market currencies pared losses after a surprisingly weak US jobs report sent Treasury yields tumbling, while developing-world stocks slumped as renewed concerns over the artificial intelligence trade rattled inv",
-      "date": "2026-12-04",
-      "id": "935a108aca717e67"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-      "summary": "Anthropic PBC and OpenAI are set to face formal probes in the European Union after both companies disclosed incidents during the summer where artificial intelligence agents breached testing environments and conducted hac",
-      "date": "2026-12-04",
-      "id": "16063c1b46af1384"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Crypto’s Crisis of Faith Grows Over AI Threat",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
-      "summary": "Could AI eventually crack the code that keeps your Bitcoin safe? Anna Irrera explains what's behind the latest crisis of confidence in crypto. (Source: Bloomberg)",
-      "date": "2026-12-04",
-      "id": "927a5001777e8618"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "‘Iron Man’ Game Pulled From Game Awards After Trailer Leak: Game On",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/-iron-man-game-pulled-from-game-awards-after-trailer-leak-game-on",
-      "summary": "After a trailer leaked in August, EA had to revamp the game’s entire marketing plan",
-      "date": "2026-12-04",
-      "id": "08b31d118a9f7e9a"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Nvidia Woes Revive Crisis of Confidence in Tech",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-woes-revive-crisis-of-confidence-in-tech-video",
-      "summary": "Nvidia shares slid the most in two weeks after concerns about the chipmaker’s quarterly financial filing, and disappointing growth at OpenAI added to the anxiety surrounding the chipmaker. Dan Ives, Partner at Yorkville ",
-      "date": "2026-12-04",
-      "id": "b9f785b36914d470"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Buck Stops With Nvidia's Board, Says Kevin Hassett",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/buck-stops-with-nvidia-s-board-hassett-says-video",
-      "summary": "White House National Economic Council Director Kevin Hassett says President Donald Trump's position on the future of Nvidia CEO Jensen Huang has been consistent. Hassett says Trump wants all the information to come out a",
-      "date": "2026-12-04",
-      "id": "0aeca7a4c092c025"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "Ukraine’s Ex Defense Chief Plans to Raise $1 Billion for Startup",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/ukraine-s-ex-defense-chief-plans-to-raise-1-billion-for-startup",
-      "summary": "Former Ukrainian Defense Minister Mykhailo Fedorov is planning to raise $1 billion for a new military-focused startup, in a fundraising round led by Palantir Technologies Inc., people familiar with the matter said.",
-      "date": "2026-12-04",
-      "id": "66f7a1063ea1d922"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "科技",
-      "title": "AI Posts Are All Over LinkedIn Despite Slop Crackdown",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-posts-are-all-over-linkedin-despite-slop-crackdown-video",
-      "summary": "Almost half of LinkedIn posts are written with AI despite the platform’s clampdown on “slop,” researchers say. Jacob Reid explains. (Source: Bloomberg)",
-      "date": "2026-12-04",
-      "id": "7e68ebd7993122c9"
-    },
-    {
-      "source": "bloomberg",
       "channel": "市场",
       "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
@@ -2053,15 +2035,6 @@
       "summary": "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings.",
       "date": "2026-12-03",
       "id": "0f5dee3517e99a7e"
-    },
-    {
-      "source": "bloomberg",
-      "channel": "市场",
-      "title": "Latest Oil Market News and Analysis for Dec. 4",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-      "summary": "Oil fell as scant trading volume and a broader market slump prompted investors to peel back risk ahead of the weekend.",
-      "date": "2026-12-03",
-      "id": "f3e6d7be33de5766"
     }
   ]
 }
